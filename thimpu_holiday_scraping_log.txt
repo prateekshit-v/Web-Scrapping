@@ -1,0 +1,1452 @@
+2025-07-24 17:24:01,967 - INFO - Starting processing for year 1970
+2025-07-24 17:24:01,967 - INFO - Fetching data for year 1970 from http://www.kalacakra.org/calendar/tdata/bh_1970.txt
+2025-07-24 17:24:03,090 - INFO - Successfully fetched data for year 1970. Status code: 200
+2025-07-24 17:24:03,092 - INFO - Found holiday: Thimpu Drubchen on Sep 30 for year 1970
+2025-07-24 17:24:03,092 - INFO - Found holiday: Thimphu Tshechu on Oct 7 for year 1970
+2025-07-24 17:24:03,093 - INFO - Holidays found for 1970: {'Thimpu Drubchen': (9, 30), 'Thimphu Tshechu': (10, 7)}
+2025-07-24 17:24:03,869 - INFO - Starting processing for year 1970
+2025-07-24 17:24:03,869 - INFO - Fetching data for year 1970 from http://www.kalacakra.org/calendar/tdata/bh_1970.txt
+2025-07-24 17:24:04,486 - INFO - Successfully fetched data for year 1970. Status code: 200
+2025-07-24 17:24:04,488 - INFO - Found holiday: Thimpu Drubchen on Sep 30 for year 1970
+2025-07-24 17:24:04,489 - INFO - Found holiday: Thimphu Tshechu on Oct 7 for year 1970
+2025-07-24 17:24:04,489 - INFO - Holidays found for 1970: {'Thimpu Drubchen': (9, 30), 'Thimphu Tshechu': (10, 7)}
+2025-07-24 17:24:24,476 - INFO - Starting processing for year 1970
+2025-07-24 17:24:24,476 - INFO - Fetching data for year 1970 from http://www.kalacakra.org/calendar/tdata/bh_1970.txt
+2025-07-24 17:24:25,121 - INFO - Successfully fetched data for year 1970. Status code: 200
+2025-07-24 17:24:25,124 - INFO - Found holiday: Thimpu Drubchen on Sep 30 for year 1970
+2025-07-24 17:24:25,124 - INFO - Found holiday: Thimphu Tshechu on Oct 7 for year 1970
+2025-07-24 17:24:25,125 - INFO - Holidays found for 1970: {'Thimpu Drubchen': (9, 30), 'Thimphu Tshechu': (10, 7)}
+2025-07-24 17:24:26,125 - INFO - Starting processing for year 1971
+2025-07-24 17:24:26,125 - INFO - Fetching data for year 1971 from http://www.kalacakra.org/calendar/tdata/bh_1971.txt
+2025-07-24 17:24:26,771 - INFO - Successfully fetched data for year 1971. Status code: 200
+2025-07-24 17:24:26,772 - INFO - Found holiday: Thimpu Drubchen on Sep 20 for year 1971
+2025-07-24 17:24:26,773 - INFO - Found holiday: Thimphu Tshechu on Sep 28 for year 1971
+2025-07-24 17:24:26,773 - INFO - Holidays found for 1971: {'Thimpu Drubchen': (9, 20), 'Thimphu Tshechu': (9, 28)}
+2025-07-24 17:24:27,774 - INFO - Starting processing for year 1972
+2025-07-24 17:24:27,774 - INFO - Fetching data for year 1972 from http://www.kalacakra.org/calendar/tdata/bh_1972.txt
+2025-07-24 17:24:28,422 - INFO - Successfully fetched data for year 1972. Status code: 200
+2025-07-24 17:24:28,423 - INFO - Found holiday: Thimpu Drubchen on Sep 9 for year 1972
+2025-07-24 17:24:28,423 - INFO - Found holiday: Thimphu Tshechu on Sep 17 for year 1972
+2025-07-24 17:24:28,424 - INFO - Holidays found for 1972: {'Thimpu Drubchen': (9, 9), 'Thimphu Tshechu': (9, 17)}
+2025-07-24 17:24:29,425 - INFO - Starting processing for year 1973
+2025-07-24 17:24:29,425 - INFO - Fetching data for year 1973 from http://www.kalacakra.org/calendar/tdata/bh_1973.txt
+2025-07-24 17:24:30,082 - INFO - Successfully fetched data for year 1973. Status code: 200
+2025-07-24 17:24:30,083 - INFO - Found holiday: Thimpu Drubchen on Sep 27 for year 1973
+2025-07-24 17:24:30,083 - INFO - Found holiday: Thimphu Tshechu on Oct 4 for year 1973
+2025-07-24 17:24:30,084 - INFO - Holidays found for 1973: {'Thimpu Drubchen': (9, 27), 'Thimphu Tshechu': (10, 4)}
+2025-07-24 17:24:31,085 - INFO - Starting processing for year 1974
+2025-07-24 17:24:31,085 - INFO - Fetching data for year 1974 from http://www.kalacakra.org/calendar/tdata/bh_1974.txt
+2025-07-24 17:24:31,734 - INFO - Successfully fetched data for year 1974. Status code: 200
+2025-07-24 17:24:31,735 - INFO - Found holiday: Thimpu Drubchen on Sep 17 for year 1974
+2025-07-24 17:24:31,735 - INFO - Found holiday: Thimphu Tshechu on Sep 24 for year 1974
+2025-07-24 17:24:31,736 - INFO - Holidays found for 1974: {'Thimpu Drubchen': (9, 17), 'Thimphu Tshechu': (9, 24)}
+2025-07-24 17:24:32,737 - INFO - Starting processing for year 1975
+2025-07-24 17:24:32,737 - INFO - Fetching data for year 1975 from http://www.kalacakra.org/calendar/tdata/bh_1975.txt
+2025-07-24 17:24:33,381 - INFO - Successfully fetched data for year 1975. Status code: 200
+2025-07-24 17:24:33,382 - INFO - Found holiday: Thimpu Drubchen on Sep 7 for year 1975
+2025-07-24 17:24:33,383 - INFO - Found holiday: Thimphu Tshechu on Sep 14 for year 1975
+2025-07-24 17:24:33,384 - INFO - Holidays found for 1975: {'Thimpu Drubchen': (9, 7), 'Thimphu Tshechu': (9, 14)}
+2025-07-24 17:24:34,384 - INFO - Starting processing for year 1976
+2025-07-24 17:24:34,384 - INFO - Fetching data for year 1976 from http://www.kalacakra.org/calendar/tdata/bh_1976.txt
+2025-07-24 17:24:35,026 - INFO - Successfully fetched data for year 1976. Status code: 200
+2025-07-24 17:24:35,027 - INFO - Found holiday: Thimpu Drubchen on Sep 24 for year 1976
+2025-07-24 17:24:35,028 - INFO - Holidays found for 1976: {'Thimpu Drubchen': (9, 24)}
+2025-07-24 17:24:36,028 - INFO - Starting processing for year 1977
+2025-07-24 17:24:36,028 - INFO - Fetching data for year 1977 from http://www.kalacakra.org/calendar/tdata/bh_1977.txt
+2025-07-24 17:24:36,644 - INFO - Successfully fetched data for year 1977. Status code: 200
+2025-07-24 17:24:36,645 - INFO - Found holiday: Thimphu Tshechu on Sep 21 for year 1977
+2025-07-24 17:24:36,646 - INFO - Holidays found for 1977: {'Thimphu Tshechu': (9, 21)}
+2025-07-24 17:24:37,647 - INFO - Starting processing for year 1978
+2025-07-24 17:24:37,647 - INFO - Fetching data for year 1978 from http://www.kalacakra.org/calendar/tdata/bh_1978.txt
+2025-07-24 17:24:38,244 - INFO - Successfully fetched data for year 1978. Status code: 200
+2025-07-24 17:24:38,246 - INFO - Found holiday: Thimpu Drubchen on Sep 5 for year 1978
+2025-07-24 17:24:38,246 - INFO - Found holiday: Thimphu Tshechu on Sep 11 for year 1978
+2025-07-24 17:24:38,246 - INFO - Found holiday: Thimphu Tshechu on Oct 9 for year 1978
+2025-07-24 17:24:38,247 - INFO - Holidays found for 1978: {'Thimpu Drubchen': (9, 5), 'Thimphu Tshechu': (10, 9)}
+2025-07-24 17:24:39,247 - INFO - Starting processing for year 1979
+2025-07-24 17:24:39,247 - INFO - Fetching data for year 1979 from http://www.kalacakra.org/calendar/tdata/bh_1979.txt
+2025-07-24 17:24:39,920 - INFO - Successfully fetched data for year 1979. Status code: 200
+2025-07-24 17:24:39,921 - INFO - Found holiday: Thimpu Drubchen on Sep 22 for year 1979
+2025-07-24 17:24:39,921 - INFO - Found holiday: Thimphu Tshechu on Sep 29 for year 1979
+2025-07-24 17:24:39,922 - INFO - Holidays found for 1979: {'Thimpu Drubchen': (9, 22), 'Thimphu Tshechu': (9, 29)}
+2025-07-24 17:24:40,922 - INFO - Starting processing for year 1980
+2025-07-24 17:24:40,922 - INFO - Fetching data for year 1980 from http://www.kalacakra.org/calendar/tdata/bh_1980.txt
+2025-07-24 17:24:41,568 - INFO - Successfully fetched data for year 1980. Status code: 200
+2025-07-24 17:24:41,569 - INFO - Found holiday: Thimpu Drubchen on Sep 11 for year 1980
+2025-07-24 17:24:41,570 - INFO - Found holiday: Thimphu Tshechu on Sep 18 for year 1980
+2025-07-24 17:24:41,571 - INFO - Holidays found for 1980: {'Thimpu Drubchen': (9, 11), 'Thimphu Tshechu': (9, 18)}
+2025-07-24 17:24:42,571 - INFO - Starting processing for year 1981
+2025-07-24 17:24:42,571 - INFO - Fetching data for year 1981 from http://www.kalacakra.org/calendar/tdata/bh_1981.txt
+2025-07-24 17:24:43,185 - INFO - Successfully fetched data for year 1981. Status code: 200
+2025-07-24 17:24:43,186 - INFO - Found holiday: Thimpu Drubchen on Sep 28 for year 1981
+2025-07-24 17:24:43,186 - INFO - Found holiday: Thimphu Tshechu on Oct 6 for year 1981
+2025-07-24 17:24:43,187 - INFO - Holidays found for 1981: {'Thimpu Drubchen': (9, 28), 'Thimphu Tshechu': (10, 6)}
+2025-07-24 17:24:44,187 - INFO - Starting processing for year 1982
+2025-07-24 17:24:44,188 - INFO - Fetching data for year 1982 from http://www.kalacakra.org/calendar/tdata/bh_1982.txt
+2025-07-24 17:24:44,873 - INFO - Successfully fetched data for year 1982. Status code: 200
+2025-07-24 17:24:44,874 - INFO - Found holiday: Thimpu Drubchen on Sep 18 for year 1982
+2025-07-24 17:24:44,874 - INFO - Found holiday: Thimphu Tshechu on Sep 26 for year 1982
+2025-07-24 17:24:44,875 - INFO - Holidays found for 1982: {'Thimpu Drubchen': (9, 18), 'Thimphu Tshechu': (9, 26)}
+2025-07-24 17:24:45,875 - INFO - Starting processing for year 1983
+2025-07-24 17:24:45,875 - INFO - Fetching data for year 1983 from http://www.kalacakra.org/calendar/tdata/bh_1983.txt
+2025-07-24 17:24:46,486 - INFO - Successfully fetched data for year 1983. Status code: 200
+2025-07-24 17:24:46,487 - INFO - Found holiday: Thimpu Drubchen on Sep 8 for year 1983
+2025-07-24 17:24:46,487 - INFO - Found holiday: Thimphu Tshechu on Sep 16 for year 1983
+2025-07-24 17:24:46,488 - INFO - Holidays found for 1983: {'Thimpu Drubchen': (9, 8), 'Thimphu Tshechu': (9, 16)}
+2025-07-24 17:24:47,489 - INFO - Starting processing for year 1984
+2025-07-24 17:24:47,489 - INFO - Fetching data for year 1984 from http://www.kalacakra.org/calendar/tdata/bh_1984.txt
+2025-07-24 17:24:48,124 - INFO - Successfully fetched data for year 1984. Status code: 200
+2025-07-24 17:24:48,126 - INFO - Found holiday: Thimpu Drubchen on Sep 25 for year 1984
+2025-07-24 17:24:48,126 - INFO - Found holiday: Thimphu Tshechu on Oct 2 for year 1984
+2025-07-24 17:24:48,127 - INFO - Holidays found for 1984: {'Thimpu Drubchen': (9, 25), 'Thimphu Tshechu': (10, 2)}
+2025-07-24 17:24:49,127 - INFO - Starting processing for year 1985
+2025-07-24 17:24:49,127 - INFO - Fetching data for year 1985 from http://www.kalacakra.org/calendar/tdata/bh_1985.txt
+2025-07-24 17:24:49,782 - INFO - Successfully fetched data for year 1985. Status code: 200
+2025-07-24 17:24:49,783 - INFO - Found holiday: Thimpu Drubchen on Sep 16 for year 1985
+2025-07-24 17:24:49,783 - INFO - Found holiday: Thimphu Tshechu on Sep 22 for year 1985
+2025-07-24 17:24:49,784 - INFO - Holidays found for 1985: {'Thimpu Drubchen': (9, 16), 'Thimphu Tshechu': (9, 22)}
+2025-07-24 17:24:50,784 - INFO - Starting processing for year 1986
+2025-07-24 17:24:50,784 - INFO - Fetching data for year 1986 from http://www.kalacakra.org/calendar/tdata/bh_1986.txt
+2025-07-24 17:24:51,452 - INFO - Successfully fetched data for year 1986. Status code: 200
+2025-07-24 17:24:51,453 - INFO - Found holiday: Thimphu Tshechu on Sep 13 for year 1986
+2025-07-24 17:24:51,454 - INFO - Holidays found for 1986: {'Thimphu Tshechu': (9, 13)}
+2025-07-24 17:24:52,455 - INFO - Starting processing for year 1987
+2025-07-24 17:24:52,455 - INFO - Fetching data for year 1987 from http://www.kalacakra.org/calendar/tdata/bh_1987.txt
+2025-07-24 17:24:53,097 - INFO - Successfully fetched data for year 1987. Status code: 200
+2025-07-24 17:24:53,099 - INFO - Found holiday: Thimpu Drubchen on Sep 24 for year 1987
+2025-07-24 17:24:53,099 - INFO - Found holiday: Thimphu Tshechu on Sep 30 for year 1987
+2025-07-24 17:24:53,100 - INFO - Holidays found for 1987: {'Thimpu Drubchen': (9, 24), 'Thimphu Tshechu': (9, 30)}
+2025-07-24 17:24:54,100 - INFO - Starting processing for year 1988
+2025-07-24 17:24:54,100 - INFO - Fetching data for year 1988 from http://www.kalacakra.org/calendar/tdata/bh_1988.txt
+2025-07-24 17:24:54,791 - INFO - Successfully fetched data for year 1988. Status code: 200
+2025-07-24 17:24:54,793 - INFO - Found holiday: Thimpu Drubchen on Sep 13 for year 1988
+2025-07-24 17:24:54,793 - INFO - Found holiday: Thimphu Tshechu on Sep 20 for year 1988
+2025-07-24 17:24:54,794 - INFO - Holidays found for 1988: {'Thimpu Drubchen': (9, 13), 'Thimphu Tshechu': (9, 20)}
+2025-07-24 17:24:55,794 - INFO - Starting processing for year 1989
+2025-07-24 17:24:55,794 - INFO - Fetching data for year 1989 from http://www.kalacakra.org/calendar/tdata/bh_1989.txt
+2025-07-24 17:24:56,478 - INFO - Successfully fetched data for year 1989. Status code: 200
+2025-07-24 17:24:56,480 - INFO - Found holiday: Thimpu Drubchen on Oct 6 for year 1989
+2025-07-24 17:24:56,480 - INFO - Found holiday: Thimphu Tshechu on Oct 7 for year 1989
+2025-07-24 17:24:56,481 - INFO - Holidays found for 1989: {'Thimpu Drubchen': (10, 6), 'Thimphu Tshechu': (10, 7)}
+2025-07-24 17:24:57,481 - INFO - Starting processing for year 1990
+2025-07-24 17:24:57,481 - INFO - Fetching data for year 1990 from http://www.kalacakra.org/calendar/tdata/bh_1990.txt
+2025-07-24 17:24:58,138 - INFO - Successfully fetched data for year 1990. Status code: 200
+2025-07-24 17:24:58,140 - INFO - Found holiday: Thimpu Drubchen on Sep 20 for year 1990
+2025-07-24 17:24:58,140 - INFO - Found holiday: Thimphu Tshechu on Sep 27 for year 1990
+2025-07-24 17:24:58,141 - INFO - Holidays found for 1990: {'Thimpu Drubchen': (9, 20), 'Thimphu Tshechu': (9, 27)}
+2025-07-24 17:24:59,141 - INFO - Starting processing for year 1991
+2025-07-24 17:24:59,141 - INFO - Fetching data for year 1991 from http://www.kalacakra.org/calendar/tdata/bh_1991.txt
+2025-07-24 17:24:59,780 - INFO - Successfully fetched data for year 1991. Status code: 200
+2025-07-24 17:24:59,781 - INFO - Found holiday: Thimpu Drubchen on Sep 10 for year 1991
+2025-07-24 17:24:59,781 - INFO - Found holiday: Thimphu Tshechu on Sep 17 for year 1991
+2025-07-24 17:24:59,782 - INFO - Holidays found for 1991: {'Thimpu Drubchen': (9, 10), 'Thimphu Tshechu': (9, 17)}
+2025-07-24 17:25:00,783 - INFO - Starting processing for year 1992
+2025-07-24 17:25:00,783 - INFO - Fetching data for year 1992 from http://www.kalacakra.org/calendar/tdata/bh_1992.txt
+2025-07-24 17:25:02,198 - INFO - Successfully fetched data for year 1992. Status code: 200
+2025-07-24 17:25:02,200 - INFO - Found holiday: Thimpu Drubchen on Oct 2 for year 1992
+2025-07-24 17:25:02,200 - INFO - Found holiday: Thimphu Tshechu on Oct 4 for year 1992
+2025-07-24 17:25:02,201 - INFO - Holidays found for 1992: {'Thimpu Drubchen': (10, 2), 'Thimphu Tshechu': (10, 4)}
+2025-07-24 17:25:03,201 - INFO - Starting processing for year 1993
+2025-07-24 17:25:03,201 - INFO - Fetching data for year 1993 from http://www.kalacakra.org/calendar/tdata/bh_1993.txt
+2025-07-24 17:25:03,865 - INFO - Successfully fetched data for year 1993. Status code: 200
+2025-07-24 17:25:03,867 - INFO - Found holiday: Thimpu Drubchen on Sep 17 for year 1993
+2025-07-24 17:25:03,867 - INFO - Found holiday: Thimphu Tshechu on Sep 24 for year 1993
+2025-07-24 17:25:03,868 - INFO - Holidays found for 1993: {'Thimpu Drubchen': (9, 17), 'Thimphu Tshechu': (9, 24)}
+2025-07-24 17:25:04,869 - INFO - Starting processing for year 1994
+2025-07-24 17:25:04,869 - INFO - Fetching data for year 1994 from http://www.kalacakra.org/calendar/tdata/bh_1994.txt
+2025-07-24 17:25:05,529 - INFO - Successfully fetched data for year 1994. Status code: 200
+2025-07-24 17:25:05,530 - INFO - Found holiday: Thimpu Drubchen on Sep 7 for year 1994
+2025-07-24 17:25:05,530 - INFO - Found holiday: Thimphu Tshechu on Sep 14 for year 1994
+2025-07-24 17:25:05,531 - INFO - Holidays found for 1994: {'Thimpu Drubchen': (9, 7), 'Thimphu Tshechu': (9, 14)}
+2025-07-24 17:25:06,532 - INFO - Starting processing for year 1995
+2025-07-24 17:25:06,532 - INFO - Fetching data for year 1995 from http://www.kalacakra.org/calendar/tdata/bh_1995.txt
+2025-07-24 17:25:07,164 - INFO - Successfully fetched data for year 1995. Status code: 200
+2025-07-24 17:25:07,166 - INFO - Found holiday: Thimpu Drubchen on Sep 25 for year 1995
+2025-07-24 17:25:07,166 - INFO - Found holiday: Thimphu Tshechu on Oct 2 for year 1995
+2025-07-24 17:25:07,167 - INFO - Holidays found for 1995: {'Thimpu Drubchen': (9, 25), 'Thimphu Tshechu': (10, 2)}
+2025-07-24 17:25:08,167 - INFO - Starting processing for year 1996
+2025-07-24 17:25:08,167 - INFO - Fetching data for year 1996 from http://www.kalacakra.org/calendar/tdata/bh_1996.txt
+2025-07-24 17:25:08,779 - INFO - Successfully fetched data for year 1996. Status code: 200
+2025-07-24 17:25:08,781 - INFO - Found holiday: Thimpu Drubchen on Sep 14 for year 1996
+2025-07-24 17:25:08,781 - INFO - Found holiday: Thimphu Tshechu on Sep 21 for year 1996
+2025-07-24 17:25:08,782 - INFO - Holidays found for 1996: {'Thimpu Drubchen': (9, 14), 'Thimphu Tshechu': (9, 21)}
+2025-07-24 17:25:09,782 - INFO - Starting processing for year 1997
+2025-07-24 17:25:09,782 - INFO - Fetching data for year 1997 from http://www.kalacakra.org/calendar/tdata/bh_1997.txt
+2025-07-24 17:25:10,468 - INFO - Successfully fetched data for year 1997. Status code: 200
+2025-07-24 17:25:10,469 - INFO - Found holiday: Thimpu Drubchen on Oct 1 for year 1997
+2025-07-24 17:25:10,470 - INFO - Found holiday: Thimphu Tshechu on Oct 9 for year 1997
+2025-07-24 17:25:10,470 - INFO - Holidays found for 1997: {'Thimpu Drubchen': (10, 1), 'Thimphu Tshechu': (10, 9)}
+2025-07-24 17:25:11,471 - INFO - Starting processing for year 1998
+2025-07-24 17:25:11,471 - INFO - Fetching data for year 1998 from http://www.kalacakra.org/calendar/tdata/bh_1998.txt
+2025-07-24 17:25:12,117 - INFO - Successfully fetched data for year 1998. Status code: 200
+2025-07-24 17:25:12,119 - INFO - Found holiday: Thimpu Drubchen on Sep 21 for year 1998
+2025-07-24 17:25:12,119 - INFO - Found holiday: Thimphu Tshechu on Sep 29 for year 1998
+2025-07-24 17:25:12,120 - INFO - Holidays found for 1998: {'Thimpu Drubchen': (9, 21), 'Thimphu Tshechu': (9, 29)}
+2025-07-24 17:25:13,120 - INFO - Starting processing for year 1999
+2025-07-24 17:25:13,120 - INFO - Fetching data for year 1999 from http://www.kalacakra.org/calendar/tdata/bh_1999.txt
+2025-07-24 17:25:13,752 - INFO - Successfully fetched data for year 1999. Status code: 200
+2025-07-24 17:25:13,753 - INFO - Found holiday: Thimpu Drubchen on Sep 11 for year 1999
+2025-07-24 17:25:13,753 - INFO - Found holiday: Thimphu Tshechu on Sep 19 for year 1999
+2025-07-24 17:25:13,754 - INFO - Holidays found for 1999: {'Thimpu Drubchen': (9, 11), 'Thimphu Tshechu': (9, 19)}
+2025-07-24 17:25:14,754 - INFO - Starting processing for year 2000
+2025-07-24 17:25:14,755 - INFO - Fetching data for year 2000 from http://www.kalacakra.org/calendar/tdata/bh_2000.txt
+2025-07-24 17:25:15,386 - INFO - Successfully fetched data for year 2000. Status code: 200
+2025-07-24 17:25:15,387 - INFO - Found holiday: Thimpu Drubchen on Sep 28 for year 2000
+2025-07-24 17:25:15,387 - INFO - Found holiday: Thimphu Tshechu on Oct 5 for year 2000
+2025-07-24 17:25:15,388 - INFO - Holidays found for 2000: {'Thimpu Drubchen': (9, 28), 'Thimphu Tshechu': (10, 5)}
+2025-07-24 17:25:16,388 - INFO - Starting processing for year 2001
+2025-07-24 17:25:16,389 - INFO - Fetching data for year 2001 from http://www.kalacakra.org/calendar/tdata/bh_2001.txt
+2025-07-24 17:25:17,032 - INFO - Successfully fetched data for year 2001. Status code: 200
+2025-07-24 17:25:17,033 - INFO - Found holiday: Thimpu Drubchen on Sep 18 for year 2001
+2025-07-24 17:25:17,034 - INFO - Found holiday: Thimphu Tshechu on Sep 25 for year 2001
+2025-07-24 17:25:17,034 - INFO - Holidays found for 2001: {'Thimpu Drubchen': (9, 18), 'Thimphu Tshechu': (9, 25)}
+2025-07-24 17:25:18,035 - INFO - Starting processing for year 2002
+2025-07-24 17:25:18,035 - INFO - Fetching data for year 2002 from http://www.kalacakra.org/calendar/tdata/bh_2002.txt
+2025-07-24 17:25:18,691 - INFO - Successfully fetched data for year 2002. Status code: 200
+2025-07-24 17:25:18,692 - INFO - Found holiday: Thimpu Drubchen on Sep 8 for year 2002
+2025-07-24 17:25:18,692 - INFO - Found holiday: Thimphu Tshechu on Sep 15 for year 2002
+2025-07-24 17:25:18,693 - INFO - Holidays found for 2002: {'Thimpu Drubchen': (9, 8), 'Thimphu Tshechu': (9, 15)}
+2025-07-24 17:25:19,693 - INFO - Starting processing for year 2003
+2025-07-24 17:25:19,694 - INFO - Fetching data for year 2003 from http://www.kalacakra.org/calendar/tdata/bh_2003.txt
+2025-07-24 17:25:20,328 - INFO - Successfully fetched data for year 2003. Status code: 200
+2025-07-24 17:25:20,330 - INFO - Found holiday: Thimpu Drubchen on Sep 26 for year 2003
+2025-07-24 17:25:20,330 - INFO - Found holiday: Thimphu Tshechu on Oct 3 for year 2003
+2025-07-24 17:25:20,331 - INFO - Holidays found for 2003: {'Thimpu Drubchen': (9, 26), 'Thimphu Tshechu': (10, 3)}
+2025-07-24 17:25:21,331 - INFO - Starting processing for year 2004
+2025-07-24 17:25:21,331 - INFO - Fetching data for year 2004 from http://www.kalacakra.org/calendar/tdata/bh_2004.txt
+2025-07-24 17:25:22,013 - INFO - Successfully fetched data for year 2004. Status code: 200
+2025-07-24 17:25:22,015 - INFO - Found holiday: Thimpu Drubchen on Sep 16 for year 2004
+2025-07-24 17:25:22,015 - INFO - Found holiday: Thimphu Tshechu on Sep 22 for year 2004
+2025-07-24 17:25:22,016 - INFO - Holidays found for 2004: {'Thimpu Drubchen': (9, 16), 'Thimphu Tshechu': (9, 22)}
+2025-07-24 17:25:23,016 - INFO - Starting processing for year 2005
+2025-07-24 17:25:23,016 - INFO - Fetching data for year 2005 from http://www.kalacakra.org/calendar/tdata/bh_2005.txt
+2025-07-24 17:25:23,655 - INFO - Successfully fetched data for year 2005. Status code: 200
+2025-07-24 17:25:23,657 - INFO - Found holiday: Thimpu Drubchen on Sep 6 for year 2005
+2025-07-24 17:25:23,657 - INFO - Found holiday: Thimphu Tshechu on Sep 13 for year 2005
+2025-07-24 17:25:23,658 - INFO - Holidays found for 2005: {'Thimpu Drubchen': (9, 6), 'Thimphu Tshechu': (9, 13)}
+2025-07-24 17:25:24,658 - INFO - Starting processing for year 2006
+2025-07-24 17:25:24,658 - INFO - Fetching data for year 2006 from http://www.kalacakra.org/calendar/tdata/bh_2006.txt
+2025-07-24 17:25:25,347 - INFO - Successfully fetched data for year 2006. Status code: 200
+2025-07-24 17:25:25,348 - INFO - Found holiday: Thimpu Drubchen on Sep 23 for year 2006
+2025-07-24 17:25:25,348 - INFO - Found holiday: Thimphu Tshechu on Sep 30 for year 2006
+2025-07-24 17:25:25,349 - INFO - Holidays found for 2006: {'Thimpu Drubchen': (9, 23), 'Thimphu Tshechu': (9, 30)}
+2025-07-24 17:25:26,349 - INFO - Starting processing for year 2007
+2025-07-24 17:25:26,349 - INFO - Fetching data for year 2007 from http://www.kalacakra.org/calendar/tdata/bh_2007.txt
+2025-07-24 17:25:27,038 - INFO - Successfully fetched data for year 2007. Status code: 200
+2025-07-24 17:25:27,039 - INFO - Found holiday: Thimpu Drubchen on Sep 13 for year 2007
+2025-07-24 17:25:27,039 - INFO - Found holiday: Thimphu Tshechu on Sep 20 for year 2007
+2025-07-24 17:25:27,040 - INFO - Holidays found for 2007: {'Thimpu Drubchen': (9, 13), 'Thimphu Tshechu': (9, 20)}
+2025-07-24 17:25:28,041 - INFO - Starting processing for year 2008
+2025-07-24 17:25:28,041 - INFO - Fetching data for year 2008 from http://www.kalacakra.org/calendar/tdata/bh_2008.txt
+2025-07-24 17:25:28,683 - INFO - Successfully fetched data for year 2008. Status code: 200
+2025-07-24 17:25:28,684 - INFO - Found holiday: Thimpu Drubchen on Sep 29 for year 2008
+2025-07-24 17:25:28,684 - INFO - Found holiday: Thimphu Tshechu on Oct 7 for year 2008
+2025-07-24 17:25:28,685 - INFO - Holidays found for 2008: {'Thimpu Drubchen': (9, 29), 'Thimphu Tshechu': (10, 7)}
+2025-07-24 17:25:29,685 - INFO - Starting processing for year 2009
+2025-07-24 17:25:29,685 - INFO - Fetching data for year 2009 from http://www.kalacakra.org/calendar/tdata/bh_2009.txt
+2025-07-24 17:25:30,298 - INFO - Successfully fetched data for year 2009. Status code: 200
+2025-07-24 17:25:30,299 - INFO - Found holiday: Thimpu Drubchen on Sep 19 for year 2009
+2025-07-24 17:25:30,299 - INFO - Found holiday: Thimphu Tshechu on Sep 27 for year 2009
+2025-07-24 17:25:30,300 - INFO - Holidays found for 2009: {'Thimpu Drubchen': (9, 19), 'Thimphu Tshechu': (9, 27)}
+2025-07-24 17:25:31,300 - INFO - Starting processing for year 2010
+2025-07-24 17:25:31,300 - INFO - Fetching data for year 2010 from http://www.kalacakra.org/calendar/tdata/bh_2010.txt
+2025-07-24 17:25:31,941 - INFO - Successfully fetched data for year 2010. Status code: 200
+2025-07-24 17:25:31,942 - INFO - Found holiday: Thimpu Drubchen on Sep 10 for year 2010
+2025-07-24 17:25:31,942 - INFO - Found holiday: Thimphu Tshechu on Sep 17 for year 2010
+2025-07-24 17:25:31,943 - INFO - Holidays found for 2010: {'Thimpu Drubchen': (9, 10), 'Thimphu Tshechu': (9, 17)}
+2025-07-24 17:25:32,944 - INFO - Starting processing for year 2011
+2025-07-24 17:25:32,944 - INFO - Fetching data for year 2011 from http://www.kalacakra.org/calendar/tdata/bh_2011.txt
+2025-07-24 17:25:33,611 - INFO - Successfully fetched data for year 2011. Status code: 200
+2025-07-24 17:25:33,613 - INFO - Found holiday: Thimpu Drubchen on Sep 27 for year 2011
+2025-07-24 17:25:33,613 - INFO - Found holiday: Thimphu Tshechu on Oct 4 for year 2011
+2025-07-24 17:25:33,614 - INFO - Holidays found for 2011: {'Thimpu Drubchen': (9, 27), 'Thimphu Tshechu': (10, 4)}
+2025-07-24 17:25:34,614 - INFO - Starting processing for year 2012
+2025-07-24 17:25:34,614 - INFO - Fetching data for year 2012 from http://www.kalacakra.org/calendar/tdata/bh_2012.txt
+2025-07-24 17:25:35,233 - INFO - Successfully fetched data for year 2012. Status code: 200
+2025-07-24 17:25:35,234 - INFO - Found holiday: Thimpu Drubchen on Sep 17 for year 2012
+2025-07-24 17:25:35,234 - INFO - Found holiday: Thimphu Tshechu on Sep 23 for year 2012
+2025-07-24 17:25:35,235 - INFO - Holidays found for 2012: {'Thimpu Drubchen': (9, 17), 'Thimphu Tshechu': (9, 23)}
+2025-07-24 17:25:36,235 - INFO - Starting processing for year 2013
+2025-07-24 17:25:36,235 - INFO - Fetching data for year 2013 from http://www.kalacakra.org/calendar/tdata/bh_2013.txt
+2025-07-24 17:25:36,930 - INFO - Successfully fetched data for year 2013. Status code: 200
+2025-07-24 17:25:36,931 - INFO - Found holiday: Thimpu Drubchen on Sep 7 for year 2013
+2025-07-24 17:25:36,931 - INFO - Found holiday: Thimphu Tshechu on Sep 14 for year 2013
+2025-07-24 17:25:36,932 - INFO - Holidays found for 2013: {'Thimpu Drubchen': (9, 7), 'Thimphu Tshechu': (9, 14)}
+2025-07-24 17:25:37,933 - INFO - Starting processing for year 2014
+2025-07-24 17:25:37,933 - INFO - Fetching data for year 2014 from http://www.kalacakra.org/calendar/tdata/bh_2014.txt
+2025-07-24 17:25:38,627 - INFO - Successfully fetched data for year 2014. Status code: 200
+2025-07-24 17:25:38,629 - INFO - Found holiday: Thimpu Drubchen on Sep 25 for year 2014
+2025-07-24 17:25:38,629 - INFO - Found holiday: Thimphu Tshechu on Oct 2 for year 2014
+2025-07-24 17:25:38,630 - INFO - Holidays found for 2014: {'Thimpu Drubchen': (9, 25), 'Thimphu Tshechu': (10, 2)}
+2025-07-24 17:25:39,630 - INFO - Starting processing for year 2015
+2025-07-24 17:25:39,630 - INFO - Fetching data for year 2015 from http://www.kalacakra.org/calendar/tdata/bh_2015.txt
+2025-07-24 17:25:40,268 - INFO - Successfully fetched data for year 2015. Status code: 200
+2025-07-24 17:25:40,269 - INFO - Found holiday: Thimpu Drubchen on Sep 15 for year 2015
+2025-07-24 17:25:40,269 - INFO - Found holiday: Thimphu Tshechu on Sep 22 for year 2015
+2025-07-24 17:25:40,270 - INFO - Holidays found for 2015: {'Thimpu Drubchen': (9, 15), 'Thimphu Tshechu': (9, 22)}
+2025-07-24 17:25:41,271 - INFO - Starting processing for year 2016
+2025-07-24 17:25:41,271 - INFO - Fetching data for year 2016 from http://www.kalacakra.org/calendar/tdata/bh_2016.txt
+2025-07-24 17:25:41,955 - INFO - Successfully fetched data for year 2016. Status code: 200
+2025-07-24 17:25:41,957 - INFO - Found holiday: Thimpu Drubchen on Oct 7 for year 2016
+2025-07-24 17:25:41,957 - INFO - Found holiday: Thimphu Tshechu on Oct 8 for year 2016
+2025-07-24 17:25:41,958 - INFO - Holidays found for 2016: {'Thimpu Drubchen': (10, 7), 'Thimphu Tshechu': (10, 8)}
+2025-07-24 17:25:42,958 - INFO - Starting processing for year 2017
+2025-07-24 17:25:42,958 - INFO - Fetching data for year 2017 from http://www.kalacakra.org/calendar/tdata/bh_2017.txt
+2025-07-24 17:25:43,576 - INFO - Successfully fetched data for year 2017. Status code: 200
+2025-07-24 17:25:43,578 - INFO - Found holiday: Thimpu Drubchen on Sep 21 for year 2017
+2025-07-24 17:25:43,578 - INFO - Found holiday: Thimphu Tshechu on Sep 28 for year 2017
+2025-07-24 17:25:43,579 - INFO - Holidays found for 2017: {'Thimpu Drubchen': (9, 21), 'Thimphu Tshechu': (9, 28)}
+2025-07-24 17:25:44,579 - INFO - Starting processing for year 2018
+2025-07-24 17:25:44,579 - INFO - Fetching data for year 2018 from http://www.kalacakra.org/calendar/tdata/bh_2018.txt
+2025-07-24 17:25:45,256 - INFO - Successfully fetched data for year 2018. Status code: 200
+2025-07-24 17:25:45,257 - INFO - Found holiday: Thimpu Drubchen on Sep 11 for year 2018
+2025-07-24 17:25:45,257 - INFO - Found holiday: Thimphu Tshechu on Sep 18 for year 2018
+2025-07-24 17:25:45,258 - INFO - Holidays found for 2018: {'Thimpu Drubchen': (9, 11), 'Thimphu Tshechu': (9, 18)}
+2025-07-24 17:25:46,258 - INFO - Starting processing for year 2019
+2025-07-24 17:25:46,258 - INFO - Fetching data for year 2019 from http://www.kalacakra.org/calendar/tdata/bh_2019.txt
+2025-07-24 17:25:46,884 - INFO - Successfully fetched data for year 2019. Status code: 200
+2025-07-24 17:25:46,885 - INFO - Found holiday: Thimpu Drubchen on Oct 4 for year 2019
+2025-07-24 17:25:46,886 - INFO - Found holiday: Thimphu Tshechu on Oct 6 for year 2019
+2025-07-24 17:25:46,886 - INFO - Holidays found for 2019: {'Thimpu Drubchen': (10, 4), 'Thimphu Tshechu': (10, 6)}
+2025-07-24 17:25:47,887 - INFO - Starting processing for year 2020
+2025-07-24 17:25:47,887 - INFO - Fetching data for year 2020 from http://www.kalacakra.org/calendar/tdata/bh_2020.txt
+2025-07-24 17:25:48,493 - INFO - Successfully fetched data for year 2020. Status code: 200
+2025-07-24 17:25:48,495 - INFO - Found holiday: Thimpu Drubchen on Sep 18 for year 2020
+2025-07-24 17:25:48,495 - INFO - Found holiday: Thimphu Tshechu on Sep 25 for year 2020
+2025-07-24 17:25:48,496 - INFO - Holidays found for 2020: {'Thimpu Drubchen': (9, 18), 'Thimphu Tshechu': (9, 25)}
+2025-07-24 17:25:49,496 - INFO - Starting processing for year 2021
+2025-07-24 17:25:49,496 - INFO - Fetching data for year 2021 from http://www.kalacakra.org/calendar/tdata/bh_2021.txt
+2025-07-24 17:25:50,192 - INFO - Successfully fetched data for year 2021. Status code: 200
+2025-07-24 17:25:50,194 - INFO - Found holiday: Thimpu Drubchen on Sep 9 for year 2021
+2025-07-24 17:25:50,194 - INFO - Found holiday: Thimphu Tshechu on Sep 15 for year 2021
+2025-07-24 17:25:50,195 - INFO - Holidays found for 2021: {'Thimpu Drubchen': (9, 9), 'Thimphu Tshechu': (9, 15)}
+2025-07-24 17:25:51,195 - INFO - Starting processing for year 2022
+2025-07-24 17:25:51,195 - INFO - Fetching data for year 2022 from http://www.kalacakra.org/calendar/tdata/bh_2022.txt
+2025-07-24 17:25:51,872 - INFO - Successfully fetched data for year 2022. Status code: 200
+2025-07-24 17:25:51,873 - INFO - Found holiday: Thimpu Drubchen on Sep 26 for year 2022
+2025-07-24 17:25:51,873 - INFO - Found holiday: Thimphu Tshechu on Oct 3 for year 2022
+2025-07-24 17:25:51,874 - INFO - Holidays found for 2022: {'Thimpu Drubchen': (9, 26), 'Thimphu Tshechu': (10, 3)}
+2025-07-24 17:25:52,875 - INFO - Starting processing for year 2023
+2025-07-24 17:25:52,875 - INFO - Fetching data for year 2023 from http://www.kalacakra.org/calendar/tdata/bh_2023.txt
+2025-07-24 17:25:53,809 - INFO - Successfully fetched data for year 2023. Status code: 200
+2025-07-24 17:25:53,810 - INFO - Found holiday: Thimpu Drubchen on Sep 16 for year 2023
+2025-07-24 17:25:53,811 - INFO - Found holiday: Thimphu Tshechu on Sep 23 for year 2023
+2025-07-24 17:25:53,811 - INFO - Holidays found for 2023: {'Thimpu Drubchen': (9, 16), 'Thimphu Tshechu': (9, 23)}
+2025-07-24 17:25:54,812 - INFO - Starting processing for year 2024
+2025-07-24 17:25:54,812 - INFO - Fetching data for year 2024 from http://www.kalacakra.org/calendar/tdata/bh_2024.txt
+2025-07-24 17:25:55,478 - INFO - Successfully fetched data for year 2024. Status code: 200
+2025-07-24 17:25:55,479 - INFO - Found holiday: Thimpu Drubchen on Sep 5 for year 2024
+2025-07-24 17:25:55,479 - INFO - Found holiday: Thimphu Tshechu on Sep 13 for year 2024
+2025-07-24 17:25:55,479 - INFO - Found holiday: Thimpu Drubchen on Oct 2 for year 2024
+2025-07-24 17:25:55,480 - INFO - Found holiday: Thimphu Tshechu on Oct 10 for year 2024
+2025-07-24 17:25:55,480 - INFO - Holidays found for 2024: {'Thimpu Drubchen': (10, 2), 'Thimphu Tshechu': (10, 10)}
+2025-07-24 17:25:56,481 - INFO - Starting processing for year 2025
+2025-07-24 17:25:56,481 - INFO - Fetching data for year 2025 from http://www.kalacakra.org/calendar/tdata/bh_2025.txt
+2025-07-24 17:25:57,118 - INFO - Successfully fetched data for year 2025. Status code: 200
+2025-07-24 17:25:57,119 - INFO - Found holiday: Thimpu Drubchen on Sep 22 for year 2025
+2025-07-24 17:25:57,119 - INFO - Found holiday: Thimphu Tshechu on Sep 30 for year 2025
+2025-07-24 17:25:57,120 - INFO - Holidays found for 2025: {'Thimpu Drubchen': (9, 22), 'Thimphu Tshechu': (9, 30)}
+2025-07-24 17:25:58,120 - INFO - Starting processing for year 2026
+2025-07-24 17:25:58,120 - INFO - Fetching data for year 2026 from http://www.kalacakra.org/calendar/tdata/bh_2026.txt
+2025-07-24 17:25:58,747 - INFO - Successfully fetched data for year 2026. Status code: 200
+2025-07-24 17:25:58,748 - INFO - Found holiday: Thimpu Drubchen on Sep 12 for year 2026
+2025-07-24 17:25:58,748 - INFO - Found holiday: Thimphu Tshechu on Sep 20 for year 2026
+2025-07-24 17:25:58,749 - INFO - Holidays found for 2026: {'Thimpu Drubchen': (9, 12), 'Thimphu Tshechu': (9, 20)}
+2025-07-24 17:25:59,749 - INFO - Starting processing for year 2027
+2025-07-24 17:25:59,750 - INFO - Fetching data for year 2027 from http://www.kalacakra.org/calendar/tdata/bh_2027.txt
+2025-07-24 17:26:00,421 - INFO - Successfully fetched data for year 2027. Status code: 200
+2025-07-24 17:26:00,422 - INFO - Found holiday: Thimpu Drubchen on Sep 30 for year 2027
+2025-07-24 17:26:00,422 - INFO - Found holiday: Thimphu Tshechu on Oct 7 for year 2027
+2025-07-24 17:26:00,423 - INFO - Holidays found for 2027: {'Thimpu Drubchen': (9, 30), 'Thimphu Tshechu': (10, 7)}
+2025-07-24 17:26:01,424 - INFO - Starting processing for year 2028
+2025-07-24 17:26:01,424 - INFO - Fetching data for year 2028 from http://www.kalacakra.org/calendar/tdata/bh_2028.txt
+2025-07-24 17:26:02,070 - INFO - Successfully fetched data for year 2028. Status code: 200
+2025-07-24 17:26:02,071 - INFO - Found holiday: Thimpu Drubchen on Sep 19 for year 2028
+2025-07-24 17:26:02,072 - INFO - Found holiday: Thimphu Tshechu on Sep 26 for year 2028
+2025-07-24 17:26:02,073 - INFO - Holidays found for 2028: {'Thimpu Drubchen': (9, 19), 'Thimphu Tshechu': (9, 26)}
+2025-07-24 17:26:03,073 - INFO - Starting processing for year 2029
+2025-07-24 17:26:03,073 - INFO - Fetching data for year 2029 from http://www.kalacakra.org/calendar/tdata/bh_2029.txt
+2025-07-24 17:26:03,737 - INFO - Successfully fetched data for year 2029. Status code: 200
+2025-07-24 17:26:03,738 - INFO - Found holiday: Thimpu Drubchen on Sep 10 for year 2029
+2025-07-24 17:26:03,738 - INFO - Found holiday: Thimphu Tshechu on Sep 16 for year 2029
+2025-07-24 17:26:03,739 - INFO - Holidays found for 2029: {'Thimpu Drubchen': (9, 10), 'Thimphu Tshechu': (9, 16)}
+2025-07-24 17:26:04,739 - INFO - Starting processing for year 2030
+2025-07-24 17:26:04,739 - INFO - Fetching data for year 2030 from http://www.kalacakra.org/calendar/tdata/bh_2030.txt
+2025-07-24 17:26:05,424 - INFO - Successfully fetched data for year 2030. Status code: 200
+2025-07-24 17:26:05,426 - INFO - Found holiday: Thimpu Drubchen on Sep 27 for year 2030
+2025-07-24 17:26:05,426 - INFO - Found holiday: Thimphu Tshechu on Oct 4 for year 2030
+2025-07-24 17:26:05,426 - INFO - Holidays found for 2030: {'Thimpu Drubchen': (9, 27), 'Thimphu Tshechu': (10, 4)}
+2025-07-24 17:26:06,427 - INFO - Starting processing for year 2031
+2025-07-24 17:26:06,427 - INFO - Fetching data for year 2031 from http://www.kalacakra.org/calendar/tdata/bh_2031.txt
+2025-07-24 17:26:07,061 - INFO - Successfully fetched data for year 2031. Status code: 200
+2025-07-24 17:26:07,062 - INFO - Found holiday: Thimpu Drubchen on Sep 18 for year 2031
+2025-07-24 17:26:07,062 - INFO - Found holiday: Thimphu Tshechu on Sep 24 for year 2031
+2025-07-24 17:26:07,063 - INFO - Holidays found for 2031: {'Thimpu Drubchen': (9, 18), 'Thimphu Tshechu': (9, 24)}
+2025-07-24 17:26:08,063 - INFO - Starting processing for year 2032
+2025-07-24 17:26:08,064 - INFO - Fetching data for year 2032 from http://www.kalacakra.org/calendar/tdata/bh_2032.txt
+2025-07-24 17:26:08,699 - INFO - Successfully fetched data for year 2032. Status code: 200
+2025-07-24 17:26:08,701 - INFO - Found holiday: Thimpu Drubchen on Sep 7 for year 2032
+2025-07-24 17:26:08,701 - INFO - Found holiday: Thimphu Tshechu on Sep 14 for year 2032
+2025-07-24 17:26:08,702 - INFO - Holidays found for 2032: {'Thimpu Drubchen': (9, 7), 'Thimphu Tshechu': (9, 14)}
+2025-07-24 17:26:09,702 - INFO - Starting processing for year 2033
+2025-07-24 17:26:09,702 - INFO - Fetching data for year 2033 from http://www.kalacakra.org/calendar/tdata/bh_2033.txt
+2025-07-24 17:26:10,335 - INFO - Successfully fetched data for year 2033. Status code: 200
+2025-07-24 17:26:10,336 - INFO - Found holiday: Thimpu Drubchen on Sep 24 for year 2033
+2025-07-24 17:26:10,337 - INFO - Found holiday: Thimphu Tshechu on Oct 2 for year 2033
+2025-07-24 17:26:10,337 - INFO - Holidays found for 2033: {'Thimpu Drubchen': (9, 24), 'Thimphu Tshechu': (10, 2)}
+2025-07-24 17:26:11,338 - INFO - Starting processing for year 2034
+2025-07-24 17:26:11,338 - INFO - Fetching data for year 2034 from http://www.kalacakra.org/calendar/tdata/bh_2034.txt
+2025-07-24 17:26:11,978 - INFO - Successfully fetched data for year 2034. Status code: 200
+2025-07-24 17:26:11,979 - INFO - Found holiday: Thimpu Drubchen on Sep 14 for year 2034
+2025-07-24 17:26:11,980 - INFO - Found holiday: Thimphu Tshechu on Sep 22 for year 2034
+2025-07-24 17:26:11,981 - INFO - Holidays found for 2034: {'Thimpu Drubchen': (9, 14), 'Thimphu Tshechu': (9, 22)}
+2025-07-24 17:26:12,981 - INFO - Starting processing for year 2035
+2025-07-24 17:26:12,981 - INFO - Fetching data for year 2035 from http://www.kalacakra.org/calendar/tdata/bh_2035.txt
+2025-07-24 17:26:13,616 - INFO - Successfully fetched data for year 2035. Status code: 200
+2025-07-24 17:26:13,617 - INFO - Found holiday: Thimpu Drubchen on Oct 1 for year 2035
+2025-07-24 17:26:13,617 - INFO - Found holiday: Thimphu Tshechu on Oct 9 for year 2035
+2025-07-24 17:26:13,618 - INFO - Holidays found for 2035: {'Thimpu Drubchen': (10, 1), 'Thimphu Tshechu': (10, 9)}
+2025-07-24 17:26:14,618 - INFO - Starting processing for year 2036
+2025-07-24 17:26:14,618 - INFO - Fetching data for year 2036 from http://www.kalacakra.org/calendar/tdata/bh_2036.txt
+2025-07-24 17:26:15,255 - INFO - Successfully fetched data for year 2036. Status code: 200
+2025-07-24 17:26:15,256 - INFO - Found holiday: Thimpu Drubchen on Sep 21 for year 2036
+2025-07-24 17:26:15,256 - INFO - Found holiday: Thimphu Tshechu on Sep 28 for year 2036
+2025-07-24 17:26:15,257 - INFO - Holidays found for 2036: {'Thimpu Drubchen': (9, 21), 'Thimphu Tshechu': (9, 28)}
+2025-07-24 17:26:16,257 - INFO - Starting processing for year 2037
+2025-07-24 17:26:16,258 - INFO - Fetching data for year 2037 from http://www.kalacakra.org/calendar/tdata/bh_2037.txt
+2025-07-24 17:26:16,871 - INFO - Successfully fetched data for year 2037. Status code: 200
+2025-07-24 17:26:16,872 - INFO - Found holiday: Thimpu Drubchen on Sep 11 for year 2037
+2025-07-24 17:26:16,873 - INFO - Found holiday: Thimphu Tshechu on Sep 18 for year 2037
+2025-07-24 17:26:16,873 - INFO - Holidays found for 2037: {'Thimpu Drubchen': (9, 11), 'Thimphu Tshechu': (9, 18)}
+2025-07-24 17:26:17,874 - INFO - Starting processing for year 2038
+2025-07-24 17:26:17,874 - INFO - Fetching data for year 2038 from http://www.kalacakra.org/calendar/tdata/bh_2038.txt
+2025-07-24 17:26:18,483 - INFO - Successfully fetched data for year 2038. Status code: 200
+2025-07-24 17:26:18,484 - INFO - Found holiday: Thimpu Drubchen on Oct 4 for year 2038
+2025-07-24 17:26:18,484 - INFO - Found holiday: Thimphu Tshechu on Oct 5 for year 2038
+2025-07-24 17:26:18,485 - INFO - Holidays found for 2038: {'Thimpu Drubchen': (10, 4), 'Thimphu Tshechu': (10, 5)}
+2025-07-24 17:26:19,485 - INFO - Starting processing for year 2039
+2025-07-24 17:26:19,485 - INFO - Fetching data for year 2039 from http://www.kalacakra.org/calendar/tdata/bh_2039.txt
+2025-07-24 17:26:20,131 - INFO - Successfully fetched data for year 2039. Status code: 200
+2025-07-24 17:26:20,134 - INFO - Found holiday: Thimpu Drubchen on Sep 19 for year 2039
+2025-07-24 17:26:20,134 - INFO - Found holiday: Thimphu Tshechu on Sep 26 for year 2039
+2025-07-24 17:26:20,135 - INFO - Holidays found for 2039: {'Thimpu Drubchen': (9, 19), 'Thimphu Tshechu': (9, 26)}
+2025-07-24 17:26:21,136 - INFO - Starting processing for year 2040
+2025-07-24 17:26:21,136 - INFO - Fetching data for year 2040 from http://www.kalacakra.org/calendar/tdata/bh_2040.txt
+2025-07-24 17:26:22,306 - INFO - Successfully fetched data for year 2040. Status code: 200
+2025-07-24 17:26:22,308 - INFO - Found holiday: Thimpu Drubchen on Sep 8 for year 2040
+2025-07-24 17:26:22,308 - INFO - Found holiday: Thimphu Tshechu on Sep 15 for year 2040
+2025-07-24 17:26:22,309 - INFO - Holidays found for 2040: {'Thimpu Drubchen': (9, 8), 'Thimphu Tshechu': (9, 15)}
+2025-07-24 17:26:23,309 - INFO - Starting processing for year 2041
+2025-07-24 17:26:23,309 - INFO - Fetching data for year 2041 from http://www.kalacakra.org/calendar/tdata/bh_2041.txt
+2025-07-24 17:26:23,924 - INFO - Successfully fetched data for year 2041. Status code: 200
+2025-07-24 17:26:23,926 - INFO - Found holiday: Thimpu Drubchen on Sep 26 for year 2041
+2025-07-24 17:26:23,926 - INFO - Found holiday: Thimphu Tshechu on Oct 3 for year 2041
+2025-07-24 17:26:23,927 - INFO - Holidays found for 2041: {'Thimpu Drubchen': (9, 26), 'Thimphu Tshechu': (10, 3)}
+2025-07-24 17:26:24,927 - INFO - Starting processing for year 2042
+2025-07-24 17:26:24,927 - INFO - Fetching data for year 2042 from http://www.kalacakra.org/calendar/tdata/bh_2042.txt
+2025-07-24 17:26:25,544 - INFO - Successfully fetched data for year 2042. Status code: 200
+2025-07-24 17:26:25,545 - INFO - Found holiday: Thimpu Drubchen on Sep 16 for year 2042
+2025-07-24 17:26:25,546 - INFO - Found holiday: Thimphu Tshechu on Sep 23 for year 2042
+2025-07-24 17:26:25,547 - INFO - Holidays found for 2042: {'Thimpu Drubchen': (9, 16), 'Thimphu Tshechu': (9, 23)}
+2025-07-24 17:26:26,547 - INFO - Starting processing for year 2043
+2025-07-24 17:26:26,547 - INFO - Fetching data for year 2043 from http://www.kalacakra.org/calendar/tdata/bh_2043.txt
+2025-07-24 17:26:27,225 - INFO - Successfully fetched data for year 2043. Status code: 200
+2025-07-24 17:26:27,226 - INFO - Found holiday: Thimpu Drubchen on Sep 6 for year 2043
+2025-07-24 17:26:27,226 - INFO - Found holiday: Thimphu Tshechu on Sep 13 for year 2043
+2025-07-24 17:26:27,226 - INFO - Found holiday: Thimpu Drubchen on Oct 9 for year 2043
+2025-07-24 17:26:27,226 - INFO - Found holiday: Thimphu Tshechu on Oct 11 for year 2043
+2025-07-24 17:26:27,227 - INFO - Holidays found for 2043: {'Thimpu Drubchen': (10, 9), 'Thimphu Tshechu': (10, 11)}
+2025-07-24 17:26:28,227 - INFO - Starting processing for year 2044
+2025-07-24 17:26:28,228 - INFO - Fetching data for year 2044 from http://www.kalacakra.org/calendar/tdata/bh_2044.txt
+2025-07-24 17:26:28,889 - INFO - Successfully fetched data for year 2044. Status code: 200
+2025-07-24 17:26:28,891 - INFO - Found holiday: Thimpu Drubchen on Sep 22 for year 2044
+2025-07-24 17:26:28,891 - INFO - Found holiday: Thimphu Tshechu on Sep 29 for year 2044
+2025-07-24 17:26:28,892 - INFO - Holidays found for 2044: {'Thimpu Drubchen': (9, 22), 'Thimphu Tshechu': (9, 29)}
+2025-07-24 17:26:29,892 - INFO - Starting processing for year 2045
+2025-07-24 17:26:29,892 - INFO - Fetching data for year 2045 from http://www.kalacakra.org/calendar/tdata/bh_2045.txt
+2025-07-24 17:26:30,518 - INFO - Successfully fetched data for year 2045. Status code: 200
+2025-07-24 17:26:30,519 - INFO - Found holiday: Thimpu Drubchen on Sep 12 for year 2045
+2025-07-24 17:26:30,519 - INFO - Found holiday: Thimphu Tshechu on Sep 19 for year 2045
+2025-07-24 17:26:30,520 - INFO - Holidays found for 2045: {'Thimpu Drubchen': (9, 12), 'Thimphu Tshechu': (9, 19)}
+2025-07-24 17:26:31,521 - INFO - Starting processing for year 2046
+2025-07-24 17:26:31,521 - INFO - Fetching data for year 2046 from http://www.kalacakra.org/calendar/tdata/bh_2046.txt
+2025-07-24 17:26:32,190 - INFO - Successfully fetched data for year 2046. Status code: 200
+2025-07-24 17:26:32,192 - INFO - Found holiday: Thimpu Drubchen on Sep 30 for year 2046
+2025-07-24 17:26:32,192 - INFO - Found holiday: Thimphu Tshechu on Oct 7 for year 2046
+2025-07-24 17:26:32,193 - INFO - Holidays found for 2046: {'Thimpu Drubchen': (9, 30), 'Thimphu Tshechu': (10, 7)}
+2025-07-24 17:26:33,193 - INFO - Starting processing for year 2047
+2025-07-24 17:26:33,194 - INFO - Fetching data for year 2047 from http://www.kalacakra.org/calendar/tdata/bh_2047.txt
+2025-07-24 17:26:33,859 - INFO - Successfully fetched data for year 2047. Status code: 200
+2025-07-24 17:26:33,860 - INFO - Found holiday: Thimpu Drubchen on Sep 20 for year 2047
+2025-07-24 17:26:33,860 - INFO - Found holiday: Thimphu Tshechu on Sep 27 for year 2047
+2025-07-24 17:26:33,861 - INFO - Holidays found for 2047: {'Thimpu Drubchen': (9, 20), 'Thimphu Tshechu': (9, 27)}
+2025-07-24 17:26:34,862 - INFO - Starting processing for year 2048
+2025-07-24 17:26:34,862 - INFO - Fetching data for year 2048 from http://www.kalacakra.org/calendar/tdata/bh_2048.txt
+2025-07-24 17:26:35,500 - INFO - Successfully fetched data for year 2048. Status code: 200
+2025-07-24 17:26:35,502 - INFO - Found holiday: Thimpu Drubchen on Sep 10 for year 2048
+2025-07-24 17:26:35,502 - INFO - Found holiday: Thimphu Tshechu on Sep 16 for year 2048
+2025-07-24 17:26:35,503 - INFO - Holidays found for 2048: {'Thimpu Drubchen': (9, 10), 'Thimphu Tshechu': (9, 16)}
+2025-07-24 17:26:36,503 - INFO - Starting processing for year 2049
+2025-07-24 17:26:36,504 - INFO - Fetching data for year 2049 from http://www.kalacakra.org/calendar/tdata/bh_2049.txt
+2025-07-24 17:26:37,112 - INFO - Successfully fetched data for year 2049. Status code: 200
+2025-07-24 17:26:37,114 - INFO - Found holiday: Thimpu Drubchen on Sep 27 for year 2049
+2025-07-24 17:26:37,114 - INFO - Found holiday: Thimphu Tshechu on Oct 4 for year 2049
+2025-07-24 17:26:37,115 - INFO - Holidays found for 2049: {'Thimpu Drubchen': (9, 27), 'Thimphu Tshechu': (10, 4)}
+2025-07-24 17:26:38,115 - INFO - Starting processing for year 2050
+2025-07-24 17:26:38,116 - INFO - Fetching data for year 2050 from http://www.kalacakra.org/calendar/tdata/bh_2050.txt
+2025-07-24 17:26:38,804 - INFO - Successfully fetched data for year 2050. Status code: 200
+2025-07-24 17:26:38,806 - INFO - Found holiday: Thimpu Drubchen on Sep 17 for year 2050
+2025-07-24 17:26:38,807 - INFO - Found holiday: Thimphu Tshechu on Sep 24 for year 2050
+2025-07-24 17:26:38,808 - INFO - Holidays found for 2050: {'Thimpu Drubchen': (9, 17), 'Thimphu Tshechu': (9, 24)}
+2025-07-24 17:26:39,808 - INFO - Starting processing for year 2051
+2025-07-24 17:26:39,808 - INFO - Fetching data for year 2051 from http://www.kalacakra.org/calendar/tdata/bh_2051.txt
+2025-07-24 17:26:41,622 - INFO - Successfully fetched data for year 2051. Status code: 200
+2025-07-24 17:26:41,623 - INFO - Found holiday: Thimpu Drubchen on Sep 7 for year 2051
+2025-07-24 17:26:41,623 - INFO - Found holiday: Thimphu Tshechu on Sep 15 for year 2051
+2025-07-24 17:26:41,624 - INFO - Holidays found for 2051: {'Thimpu Drubchen': (9, 7), 'Thimphu Tshechu': (9, 15)}
+2025-07-24 17:26:42,625 - INFO - Starting processing for year 2052
+2025-07-24 17:26:42,625 - INFO - Fetching data for year 2052 from http://www.kalacakra.org/calendar/tdata/bh_2052.txt
+2025-07-24 17:26:43,268 - INFO - Successfully fetched data for year 2052. Status code: 200
+2025-07-24 17:26:43,270 - INFO - Found holiday: Thimpu Drubchen on Sep 23 for year 2052
+2025-07-24 17:26:43,270 - INFO - Found holiday: Thimphu Tshechu on Oct 1 for year 2052
+2025-07-24 17:26:43,271 - INFO - Holidays found for 2052: {'Thimpu Drubchen': (9, 23), 'Thimphu Tshechu': (10, 1)}
+2025-07-24 17:26:44,271 - INFO - Starting processing for year 2053
+2025-07-24 17:26:44,271 - INFO - Fetching data for year 2053 from http://www.kalacakra.org/calendar/tdata/bh_2053.txt
+2025-07-24 17:26:44,936 - INFO - Successfully fetched data for year 2053. Status code: 200
+2025-07-24 17:26:44,938 - INFO - Found holiday: Thimpu Drubchen on Sep 14 for year 2053
+2025-07-24 17:26:44,938 - INFO - Found holiday: Thimphu Tshechu on Sep 21 for year 2053
+2025-07-24 17:26:44,940 - INFO - Holidays found for 2053: {'Thimpu Drubchen': (9, 14), 'Thimphu Tshechu': (9, 21)}
+2025-07-24 17:26:45,941 - INFO - Starting processing for year 2054
+2025-07-24 17:26:45,941 - INFO - Fetching data for year 2054 from http://www.kalacakra.org/calendar/tdata/bh_2054.txt
+2025-07-24 17:26:46,562 - INFO - Successfully fetched data for year 2054. Status code: 200
+2025-07-24 17:26:46,563 - INFO - Found holiday: Thimpu Drubchen on Oct 7 for year 2054
+2025-07-24 17:26:46,563 - INFO - Found holiday: Thimphu Tshechu on Oct 8 for year 2054
+2025-07-24 17:26:46,564 - INFO - Holidays found for 2054: {'Thimpu Drubchen': (10, 7), 'Thimphu Tshechu': (10, 8)}
+2025-07-24 17:26:47,564 - INFO - Starting processing for year 2055
+2025-07-24 17:26:47,565 - INFO - Fetching data for year 2055 from http://www.kalacakra.org/calendar/tdata/bh_2055.txt
+2025-07-24 17:26:48,240 - INFO - Successfully fetched data for year 2055. Status code: 200
+2025-07-24 17:26:48,242 - INFO - Found holiday: Thimpu Drubchen on Sep 22 for year 2055
+2025-07-24 17:26:48,242 - INFO - Found holiday: Thimphu Tshechu on Sep 28 for year 2055
+2025-07-24 17:26:48,243 - INFO - Holidays found for 2055: {'Thimpu Drubchen': (9, 22), 'Thimphu Tshechu': (9, 28)}
+2025-07-24 17:26:49,243 - INFO - Starting processing for year 2056
+2025-07-24 17:26:49,243 - INFO - Fetching data for year 2056 from http://www.kalacakra.org/calendar/tdata/bh_2056.txt
+2025-07-24 17:26:49,880 - INFO - Successfully fetched data for year 2056. Status code: 200
+2025-07-24 17:26:49,881 - INFO - Found holiday: Thimpu Drubchen on Sep 11 for year 2056
+2025-07-24 17:26:49,882 - INFO - Found holiday: Thimphu Tshechu on Sep 18 for year 2056
+2025-07-24 17:26:49,883 - INFO - Holidays found for 2056: {'Thimpu Drubchen': (9, 11), 'Thimphu Tshechu': (9, 18)}
+2025-07-24 17:26:50,883 - INFO - Starting processing for year 2057
+2025-07-24 17:26:50,883 - INFO - Fetching data for year 2057 from http://www.kalacakra.org/calendar/tdata/bh_2057.txt
+2025-07-24 17:26:51,559 - INFO - Successfully fetched data for year 2057. Status code: 200
+2025-07-24 17:26:51,560 - INFO - Found holiday: Thimpu Drubchen on Oct 4 for year 2057
+2025-07-24 17:26:51,561 - INFO - Found holiday: Thimphu Tshechu on Oct 5 for year 2057
+2025-07-24 17:26:51,562 - INFO - Holidays found for 2057: {'Thimpu Drubchen': (10, 4), 'Thimphu Tshechu': (10, 5)}
+2025-07-24 17:26:52,562 - INFO - Starting processing for year 2058
+2025-07-24 17:26:52,562 - INFO - Fetching data for year 2058 from http://www.kalacakra.org/calendar/tdata/bh_2058.txt
+2025-07-24 17:26:53,181 - INFO - Successfully fetched data for year 2058. Status code: 200
+2025-07-24 17:26:53,183 - INFO - Found holiday: Thimpu Drubchen on Sep 19 for year 2058
+2025-07-24 17:26:53,183 - INFO - Found holiday: Thimphu Tshechu on Sep 26 for year 2058
+2025-07-24 17:26:53,184 - INFO - Holidays found for 2058: {'Thimpu Drubchen': (9, 19), 'Thimphu Tshechu': (9, 26)}
+2025-07-24 17:26:54,184 - INFO - Starting processing for year 2059
+2025-07-24 17:26:54,184 - INFO - Fetching data for year 2059 from http://www.kalacakra.org/calendar/tdata/bh_2059.txt
+2025-07-24 17:26:54,870 - INFO - Successfully fetched data for year 2059. Status code: 200
+2025-07-24 17:26:54,871 - INFO - Found holiday: Thimpu Drubchen on Sep 9 for year 2059
+2025-07-24 17:26:54,871 - INFO - Found holiday: Thimphu Tshechu on Sep 16 for year 2059
+2025-07-24 17:26:54,873 - INFO - Holidays found for 2059: {'Thimpu Drubchen': (9, 9), 'Thimphu Tshechu': (9, 16)}
+2025-07-24 17:26:55,873 - INFO - Starting processing for year 2060
+2025-07-24 17:26:55,873 - INFO - Fetching data for year 2060 from http://www.kalacakra.org/calendar/tdata/bh_2060.txt
+2025-07-24 17:26:56,540 - INFO - Successfully fetched data for year 2060. Status code: 200
+2025-07-24 17:26:56,541 - INFO - Found holiday: Thimpu Drubchen on Sep 25 for year 2060
+2025-07-24 17:26:56,542 - INFO - Found holiday: Thimphu Tshechu on Oct 3 for year 2060
+2025-07-24 17:26:56,543 - INFO - Holidays found for 2060: {'Thimpu Drubchen': (9, 25), 'Thimphu Tshechu': (10, 3)}
+2025-07-24 17:26:57,544 - INFO - Starting processing for year 2061
+2025-07-24 17:26:57,544 - INFO - Fetching data for year 2061 from http://www.kalacakra.org/calendar/tdata/bh_2061.txt
+2025-07-24 17:26:58,225 - INFO - Successfully fetched data for year 2061. Status code: 200
+2025-07-24 17:26:58,227 - INFO - Found holiday: Thimpu Drubchen on Sep 15 for year 2061
+2025-07-24 17:26:58,227 - INFO - Found holiday: Thimphu Tshechu on Sep 23 for year 2061
+2025-07-24 17:27:03,162 - INFO - Starting processing for year 1970
+2025-07-24 17:27:03,162 - INFO - Fetching data for year 1970 from https://www.kalacakra.org/calendar/tdata/bh_1970.txt
+2025-07-24 17:27:03,506 - ERROR - Failed to fetch data for year 1970: HTTPSConnectionPool(host='www.kalacakra.org', port=443): Max retries exceeded with url: /calendar/tdata/bh_1970.txt (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.kalacakra.org'. (_ssl.c:1000)")))
+2025-07-24 17:27:04,506 - INFO - Starting processing for year 1971
+2025-07-24 17:27:04,506 - INFO - Fetching data for year 1971 from https://www.kalacakra.org/calendar/tdata/bh_1971.txt
+2025-07-24 17:27:04,834 - ERROR - Failed to fetch data for year 1971: HTTPSConnectionPool(host='www.kalacakra.org', port=443): Max retries exceeded with url: /calendar/tdata/bh_1971.txt (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.kalacakra.org'. (_ssl.c:1000)")))
+2025-07-24 17:27:05,835 - INFO - Starting processing for year 1972
+2025-07-24 17:27:05,835 - INFO - Fetching data for year 1972 from https://www.kalacakra.org/calendar/tdata/bh_1972.txt
+2025-07-24 17:27:06,172 - ERROR - Failed to fetch data for year 1972: HTTPSConnectionPool(host='www.kalacakra.org', port=443): Max retries exceeded with url: /calendar/tdata/bh_1972.txt (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.kalacakra.org'. (_ssl.c:1000)")))
+2025-07-24 17:27:07,172 - INFO - Starting processing for year 1973
+2025-07-24 17:27:07,172 - INFO - Fetching data for year 1973 from https://www.kalacakra.org/calendar/tdata/bh_1973.txt
+2025-07-24 17:27:07,490 - ERROR - Failed to fetch data for year 1973: HTTPSConnectionPool(host='www.kalacakra.org', port=443): Max retries exceeded with url: /calendar/tdata/bh_1973.txt (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.kalacakra.org'. (_ssl.c:1000)")))
+2025-07-24 17:27:30,730 - INFO - Starting processing for year 1970
+2025-07-24 17:27:30,730 - INFO - Fetching data for year 1970 from http://www.kalacakra.org/calendar/tdata/bh_1970.txt
+2025-07-24 17:27:31,387 - INFO - Successfully fetched data for year 1970. Status code: 200
+2025-07-24 17:27:31,389 - INFO - Found holiday: Thimpu Drubchen on Oct 6 (lha mtshams) for year 1970
+2025-07-24 17:27:31,389 - INFO - Found holiday: Thimphu Tshechu on Oct 10 (gro zhin) for year 1970
+2025-07-24 17:27:31,390 - INFO - Stored Thimpu Drubchen for 1970: Oct 6
+2025-07-24 17:27:31,390 - INFO - Stored Thimphu Tshechu for 1970: Oct 10 (start of 3-day holiday)
+2025-07-24 17:27:32,390 - INFO - Starting processing for year 1971
+2025-07-24 17:27:32,390 - INFO - Fetching data for year 1971 from http://www.kalacakra.org/calendar/tdata/bh_1971.txt
+2025-07-24 17:27:33,002 - INFO - Successfully fetched data for year 1971. Status code: 200
+2025-07-24 17:27:33,004 - INFO - Found holiday: Thimpu Drubchen on Sep 25 (sa ga) for year 1971
+2025-07-24 17:27:33,004 - INFO - Found holiday: Thimphu Tshechu on Sep 29 (chu stod) for year 1971
+2025-07-24 17:27:33,005 - INFO - Stored Thimpu Drubchen for 1971: Sep 25
+2025-07-24 17:27:33,005 - INFO - Stored Thimphu Tshechu for 1971: Sep 29 (start of 3-day holiday)
+2025-07-24 17:27:34,005 - INFO - Starting processing for year 1972
+2025-07-24 17:27:34,005 - INFO - Fetching data for year 1972 from http://www.kalacakra.org/calendar/tdata/bh_1972.txt
+2025-07-24 17:27:34,627 - INFO - Successfully fetched data for year 1972. Status code: 200
+2025-07-24 17:27:34,629 - INFO - Found holiday: Thimpu Drubchen on Sep 13 (sa ri) for year 1972
+2025-07-24 17:27:34,629 - INFO - Found holiday: Thimphu Tshechu on Sep 18 (chu stod) for year 1972
+2025-07-24 17:27:34,630 - INFO - Stored Thimpu Drubchen for 1972: Sep 13
+2025-07-24 17:27:34,630 - INFO - Stored Thimphu Tshechu for 1972: Sep 18 (start of 3-day holiday)
+2025-07-24 17:27:35,630 - INFO - Starting processing for year 1973
+2025-07-24 17:27:35,631 - INFO - Fetching data for year 1973 from http://www.kalacakra.org/calendar/tdata/bh_1973.txt
+2025-07-24 17:27:36,272 - INFO - Successfully fetched data for year 1973. Status code: 200
+2025-07-24 17:27:36,274 - INFO - Found holiday: Thimpu Drubchen on Oct 2 (lha mtshams) for year 1973
+2025-07-24 17:27:36,274 - INFO - Found holiday: Thimphu Tshechu on Oct 6 (chu smad) for year 1973
+2025-07-24 17:27:36,275 - INFO - Stored Thimpu Drubchen for 1973: Oct 2
+2025-07-24 17:27:36,275 - INFO - Stored Thimphu Tshechu for 1973: Oct 6 (start of 3-day holiday)
+2025-07-24 17:27:37,275 - INFO - Starting processing for year 1974
+2025-07-24 17:27:37,275 - INFO - Fetching data for year 1974 from http://www.kalacakra.org/calendar/tdata/bh_1974.txt
+2025-07-24 17:27:37,948 - INFO - Successfully fetched data for year 1974. Status code: 200
+2025-07-24 17:27:37,949 - INFO - Found holiday: Thimpu Drubchen on Sep 21 (sa ga) for year 1974
+2025-07-24 17:27:37,949 - INFO - Found holiday: Thimphu Tshechu on Sep 25 (chu stod) for year 1974
+2025-07-24 17:27:37,950 - INFO - Stored Thimpu Drubchen for 1974: Sep 21
+2025-07-24 17:27:37,950 - INFO - Stored Thimphu Tshechu for 1974: Sep 25 (start of 3-day holiday)
+2025-07-24 17:27:38,951 - INFO - Starting processing for year 1975
+2025-07-24 17:27:38,951 - INFO - Fetching data for year 1975 from http://www.kalacakra.org/calendar/tdata/bh_1975.txt
+2025-07-24 17:27:39,629 - INFO - Successfully fetched data for year 1975. Status code: 200
+2025-07-24 17:27:39,630 - INFO - Found holiday: Thimpu Drubchen on Sep 11 (sa ga) for year 1975
+2025-07-24 17:27:39,630 - INFO - Found holiday: Thimphu Tshechu on Sep 15 (chu stod) for year 1975
+2025-07-24 17:27:39,631 - INFO - Stored Thimpu Drubchen for 1975: Sep 11
+2025-07-24 17:27:39,632 - INFO - Stored Thimphu Tshechu for 1975: Sep 15 (start of 3-day holiday)
+2025-07-24 17:27:40,632 - INFO - Starting processing for year 1976
+2025-07-24 17:27:40,632 - INFO - Fetching data for year 1976 from http://www.kalacakra.org/calendar/tdata/bh_1976.txt
+2025-07-24 17:27:41,296 - INFO - Successfully fetched data for year 1976. Status code: 200
+2025-07-24 17:27:41,297 - INFO - Found holiday: Thimpu Drubchen on Sep 29 (lha mtshams) for year 1976
+2025-07-24 17:27:41,298 - INFO - Stored Thimpu Drubchen for 1976: Sep 29
+2025-07-24 17:27:42,298 - INFO - Starting processing for year 1977
+2025-07-24 17:27:42,298 - INFO - Fetching data for year 1977 from http://www.kalacakra.org/calendar/tdata/bh_1977.txt
+2025-07-24 17:27:42,952 - INFO - Successfully fetched data for year 1977. Status code: 200
+2025-07-24 17:27:42,953 - INFO - Found holiday: Thimphu Tshechu on Sep 22 (chu stod) for year 1977
+2025-07-24 17:27:42,954 - INFO - Stored Thimphu Tshechu for 1977: Sep 22 (start of 3-day holiday)
+2025-07-24 17:27:43,954 - INFO - Starting processing for year 1978
+2025-07-24 17:27:43,954 - INFO - Fetching data for year 1978 from http://www.kalacakra.org/calendar/tdata/bh_1978.txt
+2025-07-24 17:27:44,627 - INFO - Successfully fetched data for year 1978. Status code: 200
+2025-07-24 17:27:44,628 - INFO - Found holiday: Thimpu Drubchen on Sep 8 (sa ri) for year 1978
+2025-07-24 17:27:44,628 - INFO - Found holiday: Thimphu Tshechu on Sep 12 (chu stod) for year 1978
+2025-07-24 17:27:44,629 - INFO - Found holiday: Thimphu Tshechu on Oct 11 (chu smad) for year 1978
+2025-07-24 17:27:44,629 - INFO - Stored Thimpu Drubchen for 1978: Sep 8
+2025-07-24 17:27:44,629 - INFO - Stored Thimphu Tshechu for 1978: Oct 11 (start of 3-day holiday)
+2025-07-24 17:27:45,630 - INFO - Starting processing for year 1979
+2025-07-24 17:27:45,630 - INFO - Fetching data for year 1979 from http://www.kalacakra.org/calendar/tdata/bh_1979.txt
+2025-07-24 17:27:46,290 - INFO - Successfully fetched data for year 1979. Status code: 200
+2025-07-24 17:27:46,292 - INFO - Found holiday: Thimpu Drubchen on Sep 27 (lha mtshams) for year 1979
+2025-07-24 17:27:46,292 - INFO - Found holiday: Thimphu Tshechu on Oct 1 (chu smad) for year 1979
+2025-07-24 17:27:46,293 - INFO - Stored Thimpu Drubchen for 1979: Sep 27
+2025-07-24 17:27:46,293 - INFO - Stored Thimphu Tshechu for 1979: Oct 1 (start of 3-day holiday)
+2025-07-24 17:27:47,293 - INFO - Starting processing for year 1980
+2025-07-24 17:27:47,293 - INFO - Fetching data for year 1980 from http://www.kalacakra.org/calendar/tdata/bh_1980.txt
+2025-07-24 17:27:47,941 - INFO - Successfully fetched data for year 1980. Status code: 200
+2025-07-24 17:27:47,943 - INFO - Found holiday: Thimpu Drubchen on Sep 15 (sa ga) for year 1980
+2025-07-24 17:27:47,943 - INFO - Found holiday: Thimphu Tshechu on Sep 19 (chu stod) for year 1980
+2025-07-24 17:27:47,944 - INFO - Stored Thimpu Drubchen for 1980: Sep 15
+2025-07-24 17:27:47,944 - INFO - Stored Thimphu Tshechu for 1980: Sep 19 (start of 3-day holiday)
+2025-07-24 17:27:48,944 - INFO - Starting processing for year 1981
+2025-07-24 17:27:48,944 - INFO - Fetching data for year 1981 from http://www.kalacakra.org/calendar/tdata/bh_1981.txt
+2025-07-24 17:27:49,610 - INFO - Successfully fetched data for year 1981. Status code: 200
+2025-07-24 17:27:49,611 - INFO - Found holiday: Thimpu Drubchen on Oct 4 (lha mtshams) for year 1981
+2025-07-24 17:27:49,612 - INFO - Found holiday: Thimphu Tshechu on Oct 8 (chu smad) for year 1981
+2025-07-24 17:27:49,612 - INFO - Stored Thimpu Drubchen for 1981: Oct 4
+2025-07-24 17:27:49,613 - INFO - Stored Thimphu Tshechu for 1981: Oct 8 (start of 3-day holiday)
+2025-07-24 17:27:50,613 - INFO - Starting processing for year 1982
+2025-07-24 17:27:50,613 - INFO - Fetching data for year 1982 from http://www.kalacakra.org/calendar/tdata/bh_1982.txt
+2025-07-24 17:27:51,260 - INFO - Successfully fetched data for year 1982. Status code: 200
+2025-07-24 17:27:51,261 - INFO - Found holiday: Thimpu Drubchen on Sep 23 (lha mtshams) for year 1982
+2025-07-24 17:27:51,261 - INFO - Found holiday: Thimphu Tshechu on Sep 27 (chu stod) for year 1982
+2025-07-24 17:27:51,262 - INFO - Stored Thimpu Drubchen for 1982: Sep 23
+2025-07-24 17:27:51,262 - INFO - Stored Thimphu Tshechu for 1982: Sep 27 (start of 3-day holiday)
+2025-07-24 17:27:52,263 - INFO - Starting processing for year 1983
+2025-07-24 17:27:52,263 - INFO - Fetching data for year 1983 from http://www.kalacakra.org/calendar/tdata/bh_1983.txt
+2025-07-24 17:27:52,919 - INFO - Successfully fetched data for year 1983. Status code: 200
+2025-07-24 17:27:52,920 - INFO - Found holiday: Thimpu Drubchen on Sep 12 (sa ga) for year 1983
+2025-07-24 17:27:52,920 - INFO - Found holiday: Thimphu Tshechu on Sep 16 (snrubs) for year 1983
+2025-07-24 17:27:52,921 - INFO - Stored Thimpu Drubchen for 1983: Sep 12
+2025-07-24 17:27:52,921 - INFO - Stored Thimphu Tshechu for 1983: Sep 16 (start of 3-day holiday)
+2025-07-24 17:27:53,922 - INFO - Starting processing for year 1984
+2025-07-24 17:27:53,922 - INFO - Fetching data for year 1984 from http://www.kalacakra.org/calendar/tdata/bh_1984.txt
+2025-07-24 17:27:54,599 - INFO - Successfully fetched data for year 1984. Status code: 200
+2025-07-24 17:27:54,600 - INFO - Found holiday: Thimpu Drubchen on Sep 30 (lha mtshams) for year 1984
+2025-07-24 17:27:54,600 - INFO - Found holiday: Thimphu Tshechu on Oct 4 (chu smad) for year 1984
+2025-07-24 17:27:54,601 - INFO - Stored Thimpu Drubchen for 1984: Sep 30
+2025-07-24 17:27:54,601 - INFO - Stored Thimphu Tshechu for 1984: Oct 4 (start of 3-day holiday)
+2025-07-24 17:27:55,601 - INFO - Starting processing for year 1985
+2025-07-24 17:27:55,601 - INFO - Fetching data for year 1985 from http://www.kalacakra.org/calendar/tdata/bh_1985.txt
+2025-07-24 17:27:56,219 - INFO - Successfully fetched data for year 1985. Status code: 200
+2025-07-24 17:27:56,221 - INFO - Found holiday: Thimpu Drubchen on Sep 20 (lha mtshams) for year 1985
+2025-07-24 17:27:56,221 - INFO - Found holiday: Thimphu Tshechu on Sep 23 (chu stod) for year 1985
+2025-07-24 17:27:56,221 - INFO - Stored Thimpu Drubchen for 1985: Sep 20
+2025-07-24 17:27:56,222 - INFO - Stored Thimphu Tshechu for 1985: Sep 23 (start of 3-day holiday)
+2025-07-24 17:27:57,222 - INFO - Starting processing for year 1986
+2025-07-24 17:27:57,222 - INFO - Fetching data for year 1986 from http://www.kalacakra.org/calendar/tdata/bh_1986.txt
+2025-07-24 17:27:57,862 - INFO - Successfully fetched data for year 1986. Status code: 200
+2025-07-24 17:27:57,863 - INFO - Found holiday: Thimphu Tshechu on Sep 13 (snrubs) for year 1986
+2025-07-24 17:27:57,864 - INFO - Stored Thimphu Tshechu for 1986: Sep 13 (start of 3-day holiday)
+2025-07-24 17:27:58,865 - INFO - Starting processing for year 1987
+2025-07-24 17:27:58,865 - INFO - Fetching data for year 1987 from http://www.kalacakra.org/calendar/tdata/bh_1987.txt
+2025-07-24 17:27:59,531 - INFO - Successfully fetched data for year 1987. Status code: 200
+2025-07-24 17:27:59,532 - INFO - Found holiday: Thimpu Drubchen on Sep 28 (sa ga) for year 1987
+2025-07-24 17:27:59,532 - INFO - Found holiday: Thimphu Tshechu on Oct 2 (chu smad) for year 1987
+2025-07-24 17:27:59,533 - INFO - Stored Thimpu Drubchen for 1987: Sep 28
+2025-07-24 17:27:59,533 - INFO - Stored Thimphu Tshechu for 1987: Oct 2 (start of 3-day holiday)
+2025-07-24 17:28:00,533 - INFO - Starting processing for year 1988
+2025-07-24 17:28:00,533 - INFO - Fetching data for year 1988 from http://www.kalacakra.org/calendar/tdata/bh_1988.txt
+2025-07-24 17:28:01,214 - INFO - Successfully fetched data for year 1988. Status code: 200
+2025-07-24 17:28:01,216 - INFO - Found holiday: Thimpu Drubchen on Sep 17 (sa ga) for year 1988
+2025-07-24 17:28:01,216 - INFO - Found holiday: Thimphu Tshechu on Sep 21 (chu stod) for year 1988
+2025-07-24 17:28:01,217 - INFO - Stored Thimpu Drubchen for 1988: Sep 17
+2025-07-24 17:28:01,217 - INFO - Stored Thimphu Tshechu for 1988: Sep 21 (start of 3-day holiday)
+2025-07-24 17:28:02,218 - INFO - Starting processing for year 1989
+2025-07-24 17:28:02,218 - INFO - Fetching data for year 1989 from http://www.kalacakra.org/calendar/tdata/bh_1989.txt
+2025-07-24 17:28:02,883 - INFO - Successfully fetched data for year 1989. Status code: 200
+2025-07-24 17:28:02,885 - INFO - Found holiday: Thimpu Drubchen on Oct 6 (snron) for year 1989
+2025-07-24 17:28:02,885 - INFO - Found holiday: Thimphu Tshechu on Oct 10 (gro zhin) for year 1989
+2025-07-24 17:28:02,886 - INFO - Stored Thimpu Drubchen for 1989: Oct 6
+2025-07-24 17:28:02,886 - INFO - Stored Thimphu Tshechu for 1989: Oct 10 (start of 3-day holiday)
+2025-07-24 17:28:03,886 - INFO - Starting processing for year 1990
+2025-07-24 17:28:03,886 - INFO - Fetching data for year 1990 from http://www.kalacakra.org/calendar/tdata/bh_1990.txt
+2025-07-24 17:28:04,554 - INFO - Successfully fetched data for year 1990. Status code: 200
+2025-07-24 17:28:04,556 - INFO - Found holiday: Thimpu Drubchen on Sep 25 (lha mtshams) for year 1990
+2025-07-24 17:28:04,556 - INFO - Found holiday: Thimphu Tshechu on Sep 29 (chu smad) for year 1990
+2025-07-24 17:28:04,557 - INFO - Stored Thimpu Drubchen for 1990: Sep 25
+2025-07-24 17:28:04,557 - INFO - Stored Thimphu Tshechu for 1990: Sep 29 (start of 3-day holiday)
+2025-07-24 17:28:05,558 - INFO - Starting processing for year 1991
+2025-07-24 17:28:05,558 - INFO - Fetching data for year 1991 from http://www.kalacakra.org/calendar/tdata/bh_1991.txt
+2025-07-24 17:28:06,194 - INFO - Successfully fetched data for year 1991. Status code: 200
+2025-07-24 17:28:06,196 - INFO - Found holiday: Thimpu Drubchen on Sep 14 (sa ga) for year 1991
+2025-07-24 17:28:06,196 - INFO - Found holiday: Thimphu Tshechu on Sep 18 (chu stod) for year 1991
+2025-07-24 17:28:06,197 - INFO - Stored Thimpu Drubchen for 1991: Sep 14
+2025-07-24 17:28:06,197 - INFO - Stored Thimphu Tshechu for 1991: Sep 18 (start of 3-day holiday)
+2025-07-24 17:28:07,197 - INFO - Starting processing for year 1992
+2025-07-24 17:28:07,197 - INFO - Fetching data for year 1992 from http://www.kalacakra.org/calendar/tdata/bh_1992.txt
+2025-07-24 17:28:07,850 - INFO - Successfully fetched data for year 1992. Status code: 200
+2025-07-24 17:28:07,852 - INFO - Found holiday: Thimpu Drubchen on Oct 2 (snron) for year 1992
+2025-07-24 17:28:07,852 - INFO - Found holiday: Thimphu Tshechu on Oct 6 (chu smad) for year 1992
+2025-07-24 17:28:07,853 - INFO - Stored Thimpu Drubchen for 1992: Oct 2
+2025-07-24 17:28:07,853 - INFO - Stored Thimphu Tshechu for 1992: Oct 6 (start of 3-day holiday)
+2025-07-24 17:28:08,853 - INFO - Starting processing for year 1993
+2025-07-24 17:28:08,853 - INFO - Fetching data for year 1993 from http://www.kalacakra.org/calendar/tdata/bh_1993.txt
+2025-07-24 17:28:09,495 - INFO - Successfully fetched data for year 1993. Status code: 200
+2025-07-24 17:28:09,496 - INFO - Found holiday: Thimpu Drubchen on Sep 21 (sa ga) for year 1993
+2025-07-24 17:28:09,496 - INFO - Found holiday: Thimphu Tshechu on Sep 25 (chu stod) for year 1993
+2025-07-24 17:28:09,497 - INFO - Stored Thimpu Drubchen for 1993: Sep 21
+2025-07-24 17:28:09,497 - INFO - Stored Thimphu Tshechu for 1993: Sep 25 (start of 3-day holiday)
+2025-07-24 17:28:10,498 - INFO - Starting processing for year 1994
+2025-07-24 17:28:10,498 - INFO - Fetching data for year 1994 from http://www.kalacakra.org/calendar/tdata/bh_1994.txt
+2025-07-24 17:28:11,141 - INFO - Successfully fetched data for year 1994. Status code: 200
+2025-07-24 17:28:11,142 - INFO - Found holiday: Thimpu Drubchen on Sep 11 (sa ga) for year 1994
+2025-07-24 17:28:11,142 - INFO - Found holiday: Thimphu Tshechu on Sep 14 (snrubs) for year 1994
+2025-07-24 17:28:11,144 - INFO - Stored Thimpu Drubchen for 1994: Sep 11
+2025-07-24 17:28:11,144 - INFO - Stored Thimphu Tshechu for 1994: Sep 14 (start of 3-day holiday)
+2025-07-24 17:28:12,144 - INFO - Starting processing for year 1995
+2025-07-24 17:28:12,144 - INFO - Fetching data for year 1995 from http://www.kalacakra.org/calendar/tdata/bh_1995.txt
+2025-07-24 17:28:12,813 - INFO - Successfully fetched data for year 1995. Status code: 200
+2025-07-24 17:28:12,814 - INFO - Found holiday: Thimpu Drubchen on Sep 30 (lha mtshams) for year 1995
+2025-07-24 17:28:12,814 - INFO - Found holiday: Thimphu Tshechu on Oct 3 (chu smad) for year 1995
+2025-07-24 17:28:12,815 - INFO - Stored Thimpu Drubchen for 1995: Sep 30
+2025-07-24 17:28:12,815 - INFO - Stored Thimphu Tshechu for 1995: Oct 3 (start of 3-day holiday)
+2025-07-24 17:28:13,815 - INFO - Starting processing for year 1996
+2025-07-24 17:28:13,816 - INFO - Fetching data for year 1996 from http://www.kalacakra.org/calendar/tdata/bh_1996.txt
+2025-07-24 17:28:14,452 - INFO - Successfully fetched data for year 1996. Status code: 200
+2025-07-24 17:28:14,454 - INFO - Found holiday: Thimpu Drubchen on Sep 18 (sa ga) for year 1996
+2025-07-24 17:28:14,454 - INFO - Found holiday: Thimphu Tshechu on Sep 22 (chu stod) for year 1996
+2025-07-24 17:28:14,455 - INFO - Stored Thimpu Drubchen for 1996: Sep 18
+2025-07-24 17:28:14,455 - INFO - Stored Thimphu Tshechu for 1996: Sep 22 (start of 3-day holiday)
+2025-07-24 17:28:15,455 - INFO - Starting processing for year 1997
+2025-07-24 17:28:15,455 - INFO - Fetching data for year 1997 from http://www.kalacakra.org/calendar/tdata/bh_1997.txt
+2025-07-24 17:28:16,092 - INFO - Successfully fetched data for year 1997. Status code: 200
+2025-07-24 17:28:16,093 - INFO - Found holiday: Thimpu Drubchen on Oct 7 (lha mtshams) for year 1997
+2025-07-24 17:28:16,093 - INFO - Found holiday: Thimphu Tshechu on Oct 11 (chu smad) for year 1997
+2025-07-24 17:28:16,094 - INFO - Stored Thimpu Drubchen for 1997: Oct 7
+2025-07-24 17:28:16,094 - INFO - Stored Thimphu Tshechu for 1997: Oct 11 (start of 3-day holiday)
+2025-07-24 17:28:17,094 - INFO - Starting processing for year 1998
+2025-07-24 17:28:17,094 - INFO - Fetching data for year 1998 from http://www.kalacakra.org/calendar/tdata/bh_1998.txt
+2025-07-24 17:28:17,718 - INFO - Successfully fetched data for year 1998. Status code: 200
+2025-07-24 17:28:17,720 - INFO - Found holiday: Thimpu Drubchen on Sep 26 (sa ga) for year 1998
+2025-07-24 17:28:17,720 - INFO - Found holiday: Thimphu Tshechu on Oct 1 (chu smad) for year 1998
+2025-07-24 17:28:17,721 - INFO - Stored Thimpu Drubchen for 1998: Sep 26
+2025-07-24 17:28:17,721 - INFO - Stored Thimphu Tshechu for 1998: Oct 1 (start of 3-day holiday)
+2025-07-24 17:28:18,721 - INFO - Starting processing for year 1999
+2025-07-24 17:28:18,721 - INFO - Fetching data for year 1999 from http://www.kalacakra.org/calendar/tdata/bh_1999.txt
+2025-07-24 17:28:19,403 - INFO - Successfully fetched data for year 1999. Status code: 200
+2025-07-24 17:28:19,405 - INFO - Found holiday: Thimpu Drubchen on Sep 16 (sa ga) for year 1999
+2025-07-24 17:28:19,405 - INFO - Found holiday: Thimphu Tshechu on Sep 20 (chu stod) for year 1999
+2025-07-24 17:28:19,405 - INFO - Stored Thimpu Drubchen for 1999: Sep 16
+2025-07-24 17:28:19,406 - INFO - Stored Thimphu Tshechu for 1999: Sep 20 (start of 3-day holiday)
+2025-07-24 17:28:20,406 - INFO - Starting processing for year 2000
+2025-07-24 17:28:20,406 - INFO - Fetching data for year 2000 from http://www.kalacakra.org/calendar/tdata/bh_2000.txt
+2025-07-24 17:28:21,017 - INFO - Successfully fetched data for year 2000. Status code: 200
+2025-07-24 17:28:21,019 - INFO - Found holiday: Thimpu Drubchen on Oct 3 (lha mtshams) for year 2000
+2025-07-24 17:28:21,019 - INFO - Found holiday: Thimphu Tshechu on Oct 8 (gro zhin) for year 2000
+2025-07-24 17:28:21,020 - INFO - Stored Thimpu Drubchen for 2000: Oct 3
+2025-07-24 17:28:21,020 - INFO - Stored Thimphu Tshechu for 2000: Oct 8 (start of 3-day holiday)
+2025-07-24 17:28:22,020 - INFO - Starting processing for year 2001
+2025-07-24 17:28:22,020 - INFO - Fetching data for year 2001 from http://www.kalacakra.org/calendar/tdata/bh_2001.txt
+2025-07-24 17:28:22,689 - INFO - Successfully fetched data for year 2001. Status code: 200
+2025-07-24 17:28:22,690 - INFO - Found holiday: Thimpu Drubchen on Sep 23 (lha mtshams) for year 2001
+2025-07-24 17:28:22,690 - INFO - Found holiday: Thimphu Tshechu on Sep 27 (chu smad) for year 2001
+2025-07-24 17:28:22,691 - INFO - Stored Thimpu Drubchen for 2001: Sep 23
+2025-07-24 17:28:22,691 - INFO - Stored Thimphu Tshechu for 2001: Sep 27 (start of 3-day holiday)
+2025-07-24 17:28:23,692 - INFO - Starting processing for year 2002
+2025-07-24 17:28:23,692 - INFO - Fetching data for year 2002 from http://www.kalacakra.org/calendar/tdata/bh_2002.txt
+2025-07-24 17:28:24,358 - INFO - Successfully fetched data for year 2002. Status code: 200
+2025-07-24 17:28:24,359 - INFO - Found holiday: Thimpu Drubchen on Sep 12 (sa ga) for year 2002
+2025-07-24 17:28:24,359 - INFO - Found holiday: Thimphu Tshechu on Sep 16 (chu stod) for year 2002
+2025-07-24 17:28:24,360 - INFO - Stored Thimpu Drubchen for 2002: Sep 12
+2025-07-24 17:28:24,360 - INFO - Stored Thimphu Tshechu for 2002: Sep 16 (start of 3-day holiday)
+2025-07-24 17:28:25,360 - INFO - Starting processing for year 2003
+2025-07-24 17:28:25,360 - INFO - Fetching data for year 2003 from http://www.kalacakra.org/calendar/tdata/bh_2003.txt
+2025-07-24 17:28:26,033 - INFO - Successfully fetched data for year 2003. Status code: 200
+2025-07-24 17:28:26,035 - INFO - Found holiday: Thimpu Drubchen on Oct 1 (lha mtshams) for year 2003
+2025-07-24 17:28:26,037 - INFO - Found holiday: Thimphu Tshechu on Oct 5 (chu smad) for year 2003
+2025-07-24 17:28:26,038 - INFO - Stored Thimpu Drubchen for 2003: Oct 1
+2025-07-24 17:28:26,038 - INFO - Stored Thimphu Tshechu for 2003: Oct 5 (start of 3-day holiday)
+2025-07-24 17:28:27,039 - INFO - Starting processing for year 2004
+2025-07-24 17:28:27,039 - INFO - Fetching data for year 2004 from http://www.kalacakra.org/calendar/tdata/bh_2004.txt
+2025-07-24 17:28:27,732 - INFO - Successfully fetched data for year 2004. Status code: 200
+2025-07-24 17:28:27,733 - INFO - Found holiday: Thimpu Drubchen on Sep 20 (lha mtshams) for year 2004
+2025-07-24 17:28:27,734 - INFO - Found holiday: Thimphu Tshechu on Sep 23 (chu stod) for year 2004
+2025-07-24 17:28:27,734 - INFO - Stored Thimpu Drubchen for 2004: Sep 20
+2025-07-24 17:28:27,734 - INFO - Stored Thimphu Tshechu for 2004: Sep 23 (start of 3-day holiday)
+2025-07-24 17:28:28,735 - INFO - Starting processing for year 2005
+2025-07-24 17:28:28,735 - INFO - Fetching data for year 2005 from http://www.kalacakra.org/calendar/tdata/bh_2005.txt
+2025-07-24 17:28:29,382 - INFO - Successfully fetched data for year 2005. Status code: 200
+2025-07-24 17:28:29,383 - INFO - Found holiday: Thimpu Drubchen on Sep 9 (sa ri) for year 2005
+2025-07-24 17:28:29,384 - INFO - Found holiday: Thimphu Tshechu on Sep 13 (snrubs) for year 2005
+2025-07-24 17:28:29,385 - INFO - Stored Thimpu Drubchen for 2005: Sep 9
+2025-07-24 17:28:29,385 - INFO - Stored Thimphu Tshechu for 2005: Sep 13 (start of 3-day holiday)
+2025-07-24 17:28:30,385 - INFO - Starting processing for year 2006
+2025-07-24 17:28:30,385 - INFO - Fetching data for year 2006 from http://www.kalacakra.org/calendar/tdata/bh_2006.txt
+2025-07-24 17:28:31,078 - INFO - Successfully fetched data for year 2006. Status code: 200
+2025-07-24 17:28:31,080 - INFO - Found holiday: Thimpu Drubchen on Sep 28 (lha mtshams) for year 2006
+2025-07-24 17:28:31,080 - INFO - Found holiday: Thimphu Tshechu on Oct 2 (chu smad) for year 2006
+2025-07-24 17:28:31,081 - INFO - Stored Thimpu Drubchen for 2006: Sep 28
+2025-07-24 17:28:31,081 - INFO - Stored Thimphu Tshechu for 2006: Oct 2 (start of 3-day holiday)
+2025-07-24 17:28:32,082 - INFO - Starting processing for year 2007
+2025-07-24 17:28:32,082 - INFO - Fetching data for year 2007 from http://www.kalacakra.org/calendar/tdata/bh_2007.txt
+2025-07-24 17:28:32,752 - INFO - Successfully fetched data for year 2007. Status code: 200
+2025-07-24 17:28:32,753 - INFO - Found holiday: Thimpu Drubchen on Sep 17 (sa ga) for year 2007
+2025-07-24 17:28:32,753 - INFO - Found holiday: Thimphu Tshechu on Sep 22 (chu stod) for year 2007
+2025-07-24 17:28:32,754 - INFO - Stored Thimpu Drubchen for 2007: Sep 17
+2025-07-24 17:28:32,754 - INFO - Stored Thimphu Tshechu for 2007: Sep 22 (start of 3-day holiday)
+2025-07-24 17:28:33,754 - INFO - Starting processing for year 2008
+2025-07-24 17:28:33,755 - INFO - Fetching data for year 2008 from http://www.kalacakra.org/calendar/tdata/bh_2008.txt
+2025-07-24 17:28:34,412 - INFO - Successfully fetched data for year 2008. Status code: 200
+2025-07-24 17:28:34,413 - INFO - Found holiday: Thimpu Drubchen on Oct 5 (lha mtshams) for year 2008
+2025-07-24 17:28:34,413 - INFO - Found holiday: Thimphu Tshechu on Oct 9 (chu smad) for year 2008
+2025-07-24 17:28:34,414 - INFO - Stored Thimpu Drubchen for 2008: Oct 5
+2025-07-24 17:28:34,414 - INFO - Stored Thimphu Tshechu for 2008: Oct 9 (start of 3-day holiday)
+2025-07-24 17:28:35,415 - INFO - Starting processing for year 2009
+2025-07-24 17:28:35,415 - INFO - Fetching data for year 2009 from http://www.kalacakra.org/calendar/tdata/bh_2009.txt
+2025-07-24 17:28:36,036 - INFO - Successfully fetched data for year 2009. Status code: 200
+2025-07-24 17:28:36,037 - INFO - Found holiday: Thimpu Drubchen on Sep 24 (lha mtshams) for year 2009
+2025-07-24 17:28:36,037 - INFO - Found holiday: Thimphu Tshechu on Sep 28 (chu stod) for year 2009
+2025-07-24 17:28:36,038 - INFO - Stored Thimpu Drubchen for 2009: Sep 24
+2025-07-24 17:28:36,038 - INFO - Stored Thimphu Tshechu for 2009: Sep 28 (start of 3-day holiday)
+2025-07-24 17:28:37,039 - INFO - Starting processing for year 2010
+2025-07-24 17:28:37,039 - INFO - Fetching data for year 2010 from http://www.kalacakra.org/calendar/tdata/bh_2010.txt
+2025-07-24 17:28:37,706 - INFO - Successfully fetched data for year 2010. Status code: 200
+2025-07-24 17:28:37,708 - INFO - Found holiday: Thimpu Drubchen on Sep 13 (sa ri) for year 2010
+2025-07-24 17:28:37,708 - INFO - Found holiday: Thimphu Tshechu on Sep 17 (snrubs) for year 2010
+2025-07-24 17:28:37,709 - INFO - Stored Thimpu Drubchen for 2010: Sep 13
+2025-07-24 17:28:37,709 - INFO - Stored Thimphu Tshechu for 2010: Sep 17 (start of 3-day holiday)
+2025-07-24 17:28:38,709 - INFO - Starting processing for year 2011
+2025-07-24 17:28:38,709 - INFO - Fetching data for year 2011 from http://www.kalacakra.org/calendar/tdata/bh_2011.txt
+2025-07-24 17:28:39,322 - INFO - Successfully fetched data for year 2011. Status code: 200
+2025-07-24 17:28:39,324 - INFO - Found holiday: Thimpu Drubchen on Oct 2 (lha mtshams) for year 2011
+2025-07-24 17:28:39,324 - INFO - Found holiday: Thimphu Tshechu on Oct 6 (chu smad) for year 2011
+2025-07-24 17:28:39,325 - INFO - Stored Thimpu Drubchen for 2011: Oct 2
+2025-07-24 17:28:39,325 - INFO - Stored Thimphu Tshechu for 2011: Oct 6 (start of 3-day holiday)
+2025-07-24 17:28:40,325 - INFO - Starting processing for year 2012
+2025-07-24 17:28:40,325 - INFO - Fetching data for year 2012 from http://www.kalacakra.org/calendar/tdata/bh_2012.txt
+2025-07-24 17:28:40,993 - INFO - Successfully fetched data for year 2012. Status code: 200
+2025-07-24 17:28:40,994 - INFO - Found holiday: Thimpu Drubchen on Sep 21 (sa ga) for year 2012
+2025-07-24 17:28:40,994 - INFO - Found holiday: Thimphu Tshechu on Sep 25 (chu smad) for year 2012
+2025-07-24 17:28:40,995 - INFO - Stored Thimpu Drubchen for 2012: Sep 21
+2025-07-24 17:28:40,995 - INFO - Stored Thimphu Tshechu for 2012: Sep 25 (start of 3-day holiday)
+2025-07-24 17:28:41,996 - INFO - Starting processing for year 2013
+2025-07-24 17:28:41,996 - INFO - Fetching data for year 2013 from http://www.kalacakra.org/calendar/tdata/bh_2013.txt
+2025-07-24 17:28:42,667 - INFO - Successfully fetched data for year 2013. Status code: 200
+2025-07-24 17:28:42,668 - INFO - Found holiday: Thimpu Drubchen on Sep 11 (sa ga) for year 2013
+2025-07-24 17:28:42,668 - INFO - Found holiday: Thimphu Tshechu on Sep 14 (snrubs) for year 2013
+2025-07-24 17:28:42,670 - INFO - Stored Thimpu Drubchen for 2013: Sep 11
+2025-07-24 17:28:42,670 - INFO - Stored Thimphu Tshechu for 2013: Sep 14 (start of 3-day holiday)
+2025-07-24 17:28:43,670 - INFO - Starting processing for year 2014
+2025-07-24 17:28:43,670 - INFO - Fetching data for year 2014 from http://www.kalacakra.org/calendar/tdata/bh_2014.txt
+2025-07-24 17:28:44,339 - INFO - Successfully fetched data for year 2014. Status code: 200
+2025-07-24 17:28:44,341 - INFO - Found holiday: Thimpu Drubchen on Sep 30 (lha mtshams) for year 2014
+2025-07-24 17:28:44,341 - INFO - Found holiday: Thimphu Tshechu on Oct 3 (chu smad) for year 2014
+2025-07-24 17:28:44,342 - INFO - Stored Thimpu Drubchen for 2014: Sep 30
+2025-07-24 17:28:44,342 - INFO - Stored Thimphu Tshechu for 2014: Oct 3 (start of 3-day holiday)
+2025-07-24 17:28:45,342 - INFO - Starting processing for year 2015
+2025-07-24 17:28:45,342 - INFO - Fetching data for year 2015 from http://www.kalacakra.org/calendar/tdata/bh_2015.txt
+2025-07-24 17:28:45,989 - INFO - Successfully fetched data for year 2015. Status code: 200
+2025-07-24 17:28:45,991 - INFO - Found holiday: Thimpu Drubchen on Sep 19 (sa ga) for year 2015
+2025-07-24 17:28:45,991 - INFO - Found holiday: Thimphu Tshechu on Sep 23 (chu stod) for year 2015
+2025-07-24 17:28:45,992 - INFO - Stored Thimpu Drubchen for 2015: Sep 19
+2025-07-24 17:28:45,992 - INFO - Stored Thimphu Tshechu for 2015: Sep 23 (start of 3-day holiday)
+2025-07-24 17:28:46,992 - INFO - Starting processing for year 2016
+2025-07-24 17:28:46,992 - INFO - Fetching data for year 2016 from http://www.kalacakra.org/calendar/tdata/bh_2016.txt
+2025-07-24 17:28:47,606 - INFO - Successfully fetched data for year 2016. Status code: 200
+2025-07-24 17:28:47,607 - INFO - Found holiday: Thimpu Drubchen on Oct 7 (snron) for year 2016
+2025-07-24 17:28:47,608 - INFO - Found holiday: Thimphu Tshechu on Oct 11 (chu smad) for year 2016
+2025-07-24 17:28:47,608 - INFO - Stored Thimpu Drubchen for 2016: Oct 7
+2025-07-24 17:28:47,609 - INFO - Stored Thimphu Tshechu for 2016: Oct 11 (start of 3-day holiday)
+2025-07-24 17:28:48,609 - INFO - Starting processing for year 2017
+2025-07-24 17:28:48,609 - INFO - Fetching data for year 2017 from http://www.kalacakra.org/calendar/tdata/bh_2017.txt
+2025-07-24 17:28:49,248 - INFO - Successfully fetched data for year 2017. Status code: 200
+2025-07-24 17:28:49,249 - INFO - Found holiday: Thimpu Drubchen on Sep 26 (lha mtshams) for year 2017
+2025-07-24 17:28:49,250 - INFO - Found holiday: Thimphu Tshechu on Sep 30 (chu stod) for year 2017
+2025-07-24 17:28:49,250 - INFO - Stored Thimpu Drubchen for 2017: Sep 26
+2025-07-24 17:28:49,251 - INFO - Stored Thimphu Tshechu for 2017: Sep 30 (start of 3-day holiday)
+2025-07-24 17:28:50,251 - INFO - Starting processing for year 2018
+2025-07-24 17:28:50,251 - INFO - Fetching data for year 2018 from http://www.kalacakra.org/calendar/tdata/bh_2018.txt
+2025-07-24 17:28:50,945 - INFO - Successfully fetched data for year 2018. Status code: 200
+2025-07-24 17:28:50,947 - INFO - Found holiday: Thimpu Drubchen on Sep 15 (sa ga) for year 2018
+2025-07-24 17:28:50,947 - INFO - Found holiday: Thimphu Tshechu on Sep 19 (chu stod) for year 2018
+2025-07-24 17:28:50,948 - INFO - Stored Thimpu Drubchen for 2018: Sep 15
+2025-07-24 17:28:50,948 - INFO - Stored Thimphu Tshechu for 2018: Sep 19 (start of 3-day holiday)
+2025-07-24 17:28:51,948 - INFO - Starting processing for year 2019
+2025-07-24 17:28:51,948 - INFO - Fetching data for year 2019 from http://www.kalacakra.org/calendar/tdata/bh_2019.txt
+2025-07-24 17:28:52,621 - INFO - Successfully fetched data for year 2019. Status code: 200
+2025-07-24 17:28:52,622 - INFO - Found holiday: Thimpu Drubchen on Oct 4 (snron) for year 2019
+2025-07-24 17:28:52,623 - INFO - Found holiday: Thimphu Tshechu on Oct 8 (chu smad) for year 2019
+2025-07-24 17:28:52,623 - INFO - Stored Thimpu Drubchen for 2019: Oct 4
+2025-07-24 17:28:52,624 - INFO - Stored Thimphu Tshechu for 2019: Oct 8 (start of 3-day holiday)
+2025-07-24 17:28:53,624 - INFO - Starting processing for year 2020
+2025-07-24 17:28:53,624 - INFO - Fetching data for year 2020 from http://www.kalacakra.org/calendar/tdata/bh_2020.txt
+2025-07-24 17:28:54,267 - INFO - Successfully fetched data for year 2020. Status code: 200
+2025-07-24 17:28:54,269 - INFO - Found holiday: Thimpu Drubchen on Sep 22 (sa ga) for year 2020
+2025-07-24 17:28:54,269 - INFO - Found holiday: Thimphu Tshechu on Sep 26 (chu stod) for year 2020
+2025-07-24 17:28:54,270 - INFO - Stored Thimpu Drubchen for 2020: Sep 22
+2025-07-24 17:28:54,270 - INFO - Stored Thimphu Tshechu for 2020: Sep 26 (start of 3-day holiday)
+2025-07-24 17:28:55,270 - INFO - Starting processing for year 2021
+2025-07-24 17:28:55,270 - INFO - Fetching data for year 2021 from http://www.kalacakra.org/calendar/tdata/bh_2021.txt
+2025-07-24 17:28:55,944 - INFO - Successfully fetched data for year 2021. Status code: 200
+2025-07-24 17:28:55,945 - INFO - Found holiday: Thimpu Drubchen on Sep 12 (sa ga) for year 2021
+2025-07-24 17:28:55,946 - INFO - Found holiday: Thimphu Tshechu on Sep 16 (chu stod) for year 2021
+2025-07-24 17:28:55,946 - INFO - Stored Thimpu Drubchen for 2021: Sep 12
+2025-07-24 17:28:55,946 - INFO - Stored Thimphu Tshechu for 2021: Sep 16 (start of 3-day holiday)
+2025-07-24 17:28:56,947 - INFO - Starting processing for year 2022
+2025-07-24 17:28:56,947 - INFO - Fetching data for year 2022 from http://www.kalacakra.org/calendar/tdata/bh_2022.txt
+2025-07-24 17:28:57,558 - INFO - Successfully fetched data for year 2022. Status code: 200
+2025-07-24 17:28:57,559 - INFO - Found holiday: Thimpu Drubchen on Oct 1 (lha mtshams) for year 2022
+2025-07-24 17:28:57,560 - INFO - Found holiday: Thimphu Tshechu on Oct 5 (chu smad) for year 2022
+2025-07-24 17:28:57,560 - INFO - Stored Thimpu Drubchen for 2022: Oct 1
+2025-07-24 17:28:57,560 - INFO - Stored Thimphu Tshechu for 2022: Oct 5 (start of 3-day holiday)
+2025-07-24 17:28:58,561 - INFO - Starting processing for year 2023
+2025-07-24 17:28:58,561 - INFO - Fetching data for year 2023 from http://www.kalacakra.org/calendar/tdata/bh_2023.txt
+2025-07-24 17:28:59,202 - INFO - Successfully fetched data for year 2023. Status code: 200
+2025-07-24 17:28:59,203 - INFO - Found holiday: Thimpu Drubchen on Sep 21 (lha mtshams) for year 2023
+2025-07-24 17:28:59,203 - INFO - Found holiday: Thimphu Tshechu on Sep 24 (chu stod) for year 2023
+2025-07-24 17:28:59,204 - INFO - Stored Thimpu Drubchen for 2023: Sep 21
+2025-07-24 17:28:59,204 - INFO - Stored Thimphu Tshechu for 2023: Sep 24 (start of 3-day holiday)
+2025-07-24 17:29:00,204 - INFO - Starting processing for year 2024
+2025-07-24 17:29:00,204 - INFO - Fetching data for year 2024 from http://www.kalacakra.org/calendar/tdata/bh_2024.txt
+2025-07-24 17:29:00,874 - INFO - Successfully fetched data for year 2024. Status code: 200
+2025-07-24 17:29:00,876 - INFO - Found holiday: Thimpu Drubchen on Sep 9 (sa ga) for year 2024
+2025-07-24 17:29:00,876 - INFO - Found holiday: Thimphu Tshechu on Sep 13 (snrubs) for year 2024
+2025-07-24 17:29:00,876 - INFO - Found holiday: Thimpu Drubchen on Oct 8 (lha mtshams) for year 2024
+2025-07-24 17:29:00,876 - INFO - Found holiday: Thimphu Tshechu on Oct 12 (chu smad) for year 2024
+2025-07-24 17:29:00,877 - INFO - Stored Thimpu Drubchen for 2024: Oct 8
+2025-07-24 17:29:00,877 - INFO - Stored Thimphu Tshechu for 2024: Oct 12 (start of 3-day holiday)
+2025-07-24 17:29:01,877 - INFO - Starting processing for year 2025
+2025-07-24 17:29:01,877 - INFO - Fetching data for year 2025 from http://www.kalacakra.org/calendar/tdata/bh_2025.txt
+2025-07-24 17:29:02,550 - INFO - Successfully fetched data for year 2025. Status code: 200
+2025-07-24 17:29:02,551 - INFO - Found holiday: Thimpu Drubchen on Sep 28 (lha mtshams) for year 2025
+2025-07-24 17:29:02,551 - INFO - Found holiday: Thimphu Tshechu on Oct 2 (chu smad) for year 2025
+2025-07-24 17:29:02,552 - INFO - Stored Thimpu Drubchen for 2025: Sep 28
+2025-07-24 17:29:02,552 - INFO - Stored Thimphu Tshechu for 2025: Oct 2 (start of 3-day holiday)
+2025-07-24 17:29:03,553 - INFO - Starting processing for year 2026
+2025-07-24 17:29:03,553 - INFO - Fetching data for year 2026 from http://www.kalacakra.org/calendar/tdata/bh_2026.txt
+2025-07-24 17:29:04,212 - INFO - Successfully fetched data for year 2026. Status code: 200
+2025-07-24 17:29:04,214 - INFO - Found holiday: Thimpu Drubchen on Sep 17 (sa ga) for year 2026
+2025-07-24 17:29:04,214 - INFO - Found holiday: Thimphu Tshechu on Sep 21 (chu stod) for year 2026
+2025-07-24 17:29:04,215 - INFO - Stored Thimpu Drubchen for 2026: Sep 17
+2025-07-24 17:29:04,215 - INFO - Stored Thimphu Tshechu for 2026: Sep 21 (start of 3-day holiday)
+2025-07-24 17:29:05,215 - INFO - Starting processing for year 2027
+2025-07-24 17:29:05,215 - INFO - Fetching data for year 2027 from http://www.kalacakra.org/calendar/tdata/bh_2027.txt
+2025-07-24 17:29:05,914 - INFO - Successfully fetched data for year 2027. Status code: 200
+2025-07-24 17:29:05,916 - INFO - Found holiday: Thimpu Drubchen on Oct 5 (lha mtshams) for year 2027
+2025-07-24 17:29:05,916 - INFO - Found holiday: Thimphu Tshechu on Oct 10 (gro zhin) for year 2027
+2025-07-24 17:29:05,917 - INFO - Stored Thimpu Drubchen for 2027: Oct 5
+2025-07-24 17:29:05,917 - INFO - Stored Thimphu Tshechu for 2027: Oct 10 (start of 3-day holiday)
+2025-07-24 17:29:06,917 - INFO - Starting processing for year 2028
+2025-07-24 17:29:06,917 - INFO - Fetching data for year 2028 from http://www.kalacakra.org/calendar/tdata/bh_2028.txt
+2025-07-24 17:29:07,584 - INFO - Successfully fetched data for year 2028. Status code: 200
+2025-07-24 17:29:07,586 - INFO - Found holiday: Thimpu Drubchen on Sep 24 (lha mtshams) for year 2028
+2025-07-24 17:29:07,586 - INFO - Found holiday: Thimphu Tshechu on Sep 28 (chu smad) for year 2028
+2025-07-24 17:29:07,587 - INFO - Stored Thimpu Drubchen for 2028: Sep 24
+2025-07-24 17:29:07,587 - INFO - Stored Thimphu Tshechu for 2028: Sep 28 (start of 3-day holiday)
+2025-07-24 17:29:08,587 - INFO - Starting processing for year 2029
+2025-07-24 17:29:08,587 - INFO - Fetching data for year 2029 from http://www.kalacakra.org/calendar/tdata/bh_2029.txt
+2025-07-24 17:29:09,212 - INFO - Successfully fetched data for year 2029. Status code: 200
+2025-07-24 17:29:09,213 - INFO - Found holiday: Thimpu Drubchen on Sep 13 (sa ga) for year 2029
+2025-07-24 17:29:09,213 - INFO - Found holiday: Thimphu Tshechu on Sep 17 (chu stod) for year 2029
+2025-07-24 17:29:09,214 - INFO - Stored Thimpu Drubchen for 2029: Sep 13
+2025-07-24 17:29:09,214 - INFO - Stored Thimphu Tshechu for 2029: Sep 17 (start of 3-day holiday)
+2025-07-24 17:29:10,215 - INFO - Starting processing for year 2030
+2025-07-24 17:29:10,215 - INFO - Fetching data for year 2030 from http://www.kalacakra.org/calendar/tdata/bh_2030.txt
+2025-07-24 17:29:10,863 - INFO - Successfully fetched data for year 2030. Status code: 200
+2025-07-24 17:29:10,864 - INFO - Found holiday: Thimpu Drubchen on Oct 2 (lha mtshams) for year 2030
+2025-07-24 17:29:10,864 - INFO - Found holiday: Thimphu Tshechu on Oct 6 (chu smad) for year 2030
+2025-07-24 17:29:10,865 - INFO - Stored Thimpu Drubchen for 2030: Oct 2
+2025-07-24 17:29:10,866 - INFO - Stored Thimphu Tshechu for 2030: Oct 6 (start of 3-day holiday)
+2025-07-24 17:29:11,866 - INFO - Starting processing for year 2031
+2025-07-24 17:29:11,866 - INFO - Fetching data for year 2031 from http://www.kalacakra.org/calendar/tdata/bh_2031.txt
+2025-07-24 17:29:12,512 - INFO - Successfully fetched data for year 2031. Status code: 200
+2025-07-24 17:29:12,514 - INFO - Found holiday: Thimpu Drubchen on Sep 22 (sa ga) for year 2031
+2025-07-24 17:29:12,514 - INFO - Found holiday: Thimphu Tshechu on Sep 26 (chu smad) for year 2031
+2025-07-24 17:29:12,515 - INFO - Stored Thimpu Drubchen for 2031: Sep 22
+2025-07-24 17:29:12,515 - INFO - Stored Thimphu Tshechu for 2031: Sep 26 (start of 3-day holiday)
+2025-07-24 17:29:13,515 - INFO - Starting processing for year 2032
+2025-07-24 17:29:13,515 - INFO - Fetching data for year 2032 from http://www.kalacakra.org/calendar/tdata/bh_2032.txt
+2025-07-24 17:29:14,124 - INFO - Successfully fetched data for year 2032. Status code: 200
+2025-07-24 17:29:14,125 - INFO - Found holiday: Thimpu Drubchen on Sep 11 (sa ga) for year 2032
+2025-07-24 17:29:14,126 - INFO - Found holiday: Thimphu Tshechu on Sep 14 (snrubs) for year 2032
+2025-07-24 17:29:14,127 - INFO - Stored Thimpu Drubchen for 2032: Sep 11
+2025-07-24 17:29:14,127 - INFO - Stored Thimphu Tshechu for 2032: Sep 14 (start of 3-day holiday)
+2025-07-24 17:29:15,127 - INFO - Starting processing for year 2033
+2025-07-24 17:29:15,127 - INFO - Fetching data for year 2033 from http://www.kalacakra.org/calendar/tdata/bh_2033.txt
+2025-07-24 17:29:15,774 - INFO - Successfully fetched data for year 2033. Status code: 200
+2025-07-24 17:29:15,775 - INFO - Found holiday: Thimpu Drubchen on Sep 29 (lha mtshams) for year 2033
+2025-07-24 17:29:15,775 - INFO - Found holiday: Thimphu Tshechu on Oct 3 (chu smad) for year 2033
+2025-07-24 17:29:15,776 - INFO - Stored Thimpu Drubchen for 2033: Sep 29
+2025-07-24 17:29:15,776 - INFO - Stored Thimphu Tshechu for 2033: Oct 3 (start of 3-day holiday)
+2025-07-24 17:29:16,776 - INFO - Starting processing for year 2034
+2025-07-24 17:29:16,777 - INFO - Fetching data for year 2034 from http://www.kalacakra.org/calendar/tdata/bh_2034.txt
+2025-07-24 17:29:17,418 - INFO - Successfully fetched data for year 2034. Status code: 200
+2025-07-24 17:29:17,419 - INFO - Found holiday: Thimpu Drubchen on Sep 18 (sa ga) for year 2034
+2025-07-24 17:29:17,420 - INFO - Found holiday: Thimphu Tshechu on Sep 23 (chu stod) for year 2034
+2025-07-24 17:29:17,420 - INFO - Stored Thimpu Drubchen for 2034: Sep 18
+2025-07-24 17:29:17,420 - INFO - Stored Thimphu Tshechu for 2034: Sep 23 (start of 3-day holiday)
+2025-07-24 17:29:18,421 - INFO - Starting processing for year 2035
+2025-07-24 17:29:18,421 - INFO - Fetching data for year 2035 from http://www.kalacakra.org/calendar/tdata/bh_2035.txt
+2025-07-24 17:29:19,064 - INFO - Successfully fetched data for year 2035. Status code: 200
+2025-07-24 17:29:19,066 - INFO - Found holiday: Thimpu Drubchen on Oct 7 (lha mtshams) for year 2035
+2025-07-24 17:29:19,066 - INFO - Found holiday: Thimphu Tshechu on Oct 11 (chu smad) for year 2035
+2025-07-24 17:29:19,067 - INFO - Stored Thimpu Drubchen for 2035: Oct 7
+2025-07-24 17:29:19,067 - INFO - Stored Thimphu Tshechu for 2035: Oct 11 (start of 3-day holiday)
+2025-07-24 17:29:20,067 - INFO - Starting processing for year 2036
+2025-07-24 17:29:20,068 - INFO - Fetching data for year 2036 from http://www.kalacakra.org/calendar/tdata/bh_2036.txt
+2025-07-24 17:29:20,729 - INFO - Successfully fetched data for year 2036. Status code: 200
+2025-07-24 17:29:20,731 - INFO - Found holiday: Thimpu Drubchen on Sep 25 (sa ga) for year 2036
+2025-07-24 17:29:20,731 - INFO - Found holiday: Thimphu Tshechu on Sep 29 (chu stod) for year 2036
+2025-07-24 17:29:20,732 - INFO - Stored Thimpu Drubchen for 2036: Sep 25
+2025-07-24 17:29:20,732 - INFO - Stored Thimphu Tshechu for 2036: Sep 29 (start of 3-day holiday)
+2025-07-24 17:29:21,732 - INFO - Starting processing for year 2037
+2025-07-24 17:29:21,732 - INFO - Fetching data for year 2037 from http://www.kalacakra.org/calendar/tdata/bh_2037.txt
+2025-07-24 17:29:22,377 - INFO - Successfully fetched data for year 2037. Status code: 200
+2025-07-24 17:29:22,378 - INFO - Found holiday: Thimpu Drubchen on Sep 15 (sa ga) for year 2037
+2025-07-24 17:29:22,378 - INFO - Found holiday: Thimphu Tshechu on Sep 19 (chu stod) for year 2037
+2025-07-24 17:29:22,379 - INFO - Stored Thimpu Drubchen for 2037: Sep 15
+2025-07-24 17:29:22,379 - INFO - Stored Thimphu Tshechu for 2037: Sep 19 (start of 3-day holiday)
+2025-07-24 17:29:23,380 - INFO - Starting processing for year 2038
+2025-07-24 17:29:23,380 - INFO - Fetching data for year 2038 from http://www.kalacakra.org/calendar/tdata/bh_2038.txt
+2025-07-24 17:29:24,022 - INFO - Successfully fetched data for year 2038. Status code: 200
+2025-07-24 17:29:24,023 - INFO - Found holiday: Thimpu Drubchen on Oct 4 (snron) for year 2038
+2025-07-24 17:29:24,023 - INFO - Found holiday: Thimphu Tshechu on Oct 7 (chu smad) for year 2038
+2025-07-24 17:29:24,024 - INFO - Stored Thimpu Drubchen for 2038: Oct 4
+2025-07-24 17:29:24,024 - INFO - Stored Thimphu Tshechu for 2038: Oct 7 (start of 3-day holiday)
+2025-07-24 17:29:25,025 - INFO - Starting processing for year 2039
+2025-07-24 17:29:25,025 - INFO - Fetching data for year 2039 from http://www.kalacakra.org/calendar/tdata/bh_2039.txt
+2025-07-24 17:29:25,643 - INFO - Successfully fetched data for year 2039. Status code: 200
+2025-07-24 17:29:25,644 - INFO - Found holiday: Thimpu Drubchen on Sep 23 (sa ga) for year 2039
+2025-07-24 17:29:25,644 - INFO - Found holiday: Thimphu Tshechu on Sep 27 (chu stod) for year 2039
+2025-07-24 17:29:25,645 - INFO - Stored Thimpu Drubchen for 2039: Sep 23
+2025-07-24 17:29:25,645 - INFO - Stored Thimphu Tshechu for 2039: Sep 27 (start of 3-day holiday)
+2025-07-24 17:29:26,645 - INFO - Starting processing for year 2040
+2025-07-24 17:29:26,646 - INFO - Fetching data for year 2040 from http://www.kalacakra.org/calendar/tdata/bh_2040.txt
+2025-07-24 17:29:27,285 - INFO - Successfully fetched data for year 2040. Status code: 200
+2025-07-24 17:29:27,287 - INFO - Found holiday: Thimpu Drubchen on Sep 12 (sa ga) for year 2040
+2025-07-24 17:29:27,287 - INFO - Found holiday: Thimphu Tshechu on Sep 16 (chu stod) for year 2040
+2025-07-24 17:29:27,288 - INFO - Stored Thimpu Drubchen for 2040: Sep 12
+2025-07-24 17:29:27,288 - INFO - Stored Thimphu Tshechu for 2040: Sep 16 (start of 3-day holiday)
+2025-07-24 17:29:28,288 - INFO - Starting processing for year 2041
+2025-07-24 17:29:28,288 - INFO - Fetching data for year 2041 from http://www.kalacakra.org/calendar/tdata/bh_2041.txt
+2025-07-24 17:29:28,954 - INFO - Successfully fetched data for year 2041. Status code: 200
+2025-07-24 17:29:28,955 - INFO - Found holiday: Thimpu Drubchen on Oct 1 (lha mtshams) for year 2041
+2025-07-24 17:29:28,956 - INFO - Found holiday: Thimphu Tshechu on Oct 5 (chu smad) for year 2041
+2025-07-24 17:29:28,956 - INFO - Stored Thimpu Drubchen for 2041: Oct 1
+2025-07-24 17:29:28,957 - INFO - Stored Thimphu Tshechu for 2041: Oct 5 (start of 3-day holiday)
+2025-07-24 17:29:29,957 - INFO - Starting processing for year 2042
+2025-07-24 17:29:29,957 - INFO - Fetching data for year 2042 from http://www.kalacakra.org/calendar/tdata/bh_2042.txt
+2025-07-24 17:29:30,618 - INFO - Successfully fetched data for year 2042. Status code: 200
+2025-07-24 17:29:30,619 - INFO - Found holiday: Thimpu Drubchen on Sep 20 (sa ga) for year 2042
+2025-07-24 17:29:30,620 - INFO - Found holiday: Thimphu Tshechu on Sep 24 (chu stod) for year 2042
+2025-07-24 17:29:30,620 - INFO - Stored Thimpu Drubchen for 2042: Sep 20
+2025-07-24 17:29:30,621 - INFO - Stored Thimphu Tshechu for 2042: Sep 24 (start of 3-day holiday)
+2025-07-24 17:29:31,621 - INFO - Starting processing for year 2043
+2025-07-24 17:29:31,621 - INFO - Fetching data for year 2043 from http://www.kalacakra.org/calendar/tdata/bh_2043.txt
+2025-07-24 17:29:33,253 - INFO - Successfully fetched data for year 2043. Status code: 200
+2025-07-24 17:29:33,254 - INFO - Found holiday: Thimpu Drubchen on Sep 9 (sa ri) for year 2043
+2025-07-24 17:29:33,255 - INFO - Found holiday: Thimphu Tshechu on Sep 13 (snrubs) for year 2043
+2025-07-24 17:29:33,255 - INFO - Found holiday: Thimpu Drubchen on Oct 9 (snron) for year 2043
+2025-07-24 17:29:33,255 - INFO - Found holiday: Thimphu Tshechu on Oct 13 (chu smad) for year 2043
+2025-07-24 17:29:33,256 - INFO - Stored Thimpu Drubchen for 2043: Oct 9
+2025-07-24 17:29:33,256 - INFO - Stored Thimphu Tshechu for 2043: Oct 13 (start of 3-day holiday)
+2025-07-24 17:29:34,256 - INFO - Starting processing for year 2044
+2025-07-24 17:29:34,256 - INFO - Fetching data for year 2044 from http://www.kalacakra.org/calendar/tdata/bh_2044.txt
+2025-07-24 17:29:34,958 - INFO - Successfully fetched data for year 2044. Status code: 200
+2025-07-24 17:29:34,959 - INFO - Found holiday: Thimpu Drubchen on Sep 27 (lha mtshams) for year 2044
+2025-07-24 17:29:34,959 - INFO - Found holiday: Thimphu Tshechu on Oct 1 (chu stod) for year 2044
+2025-07-24 17:29:34,960 - INFO - Stored Thimpu Drubchen for 2044: Sep 27
+2025-07-24 17:29:34,960 - INFO - Stored Thimphu Tshechu for 2044: Oct 1 (start of 3-day holiday)
+2025-07-24 17:29:35,961 - INFO - Starting processing for year 2045
+2025-07-24 17:29:35,961 - INFO - Fetching data for year 2045 from http://www.kalacakra.org/calendar/tdata/bh_2045.txt
+2025-07-24 17:29:36,643 - INFO - Successfully fetched data for year 2045. Status code: 200
+2025-07-24 17:29:36,644 - INFO - Found holiday: Thimpu Drubchen on Sep 16 (sa ga) for year 2045
+2025-07-24 17:29:36,645 - INFO - Found holiday: Thimphu Tshechu on Sep 20 (chu stod) for year 2045
+2025-07-24 17:29:36,645 - INFO - Stored Thimpu Drubchen for 2045: Sep 16
+2025-07-24 17:29:36,645 - INFO - Stored Thimphu Tshechu for 2045: Sep 20 (start of 3-day holiday)
+2025-07-24 17:29:37,646 - INFO - Starting processing for year 2046
+2025-07-24 17:29:37,646 - INFO - Fetching data for year 2046 from http://www.kalacakra.org/calendar/tdata/bh_2046.txt
+2025-07-24 17:29:38,341 - INFO - Successfully fetched data for year 2046. Status code: 200
+2025-07-24 17:29:38,342 - INFO - Found holiday: Thimpu Drubchen on Oct 5 (lha mtshams) for year 2046
+2025-07-24 17:29:38,342 - INFO - Found holiday: Thimphu Tshechu on Oct 9 (chu smad) for year 2046
+2025-07-24 17:29:38,343 - INFO - Stored Thimpu Drubchen for 2046: Oct 5
+2025-07-24 17:29:38,343 - INFO - Stored Thimphu Tshechu for 2046: Oct 9 (start of 3-day holiday)
+2025-07-24 17:29:39,344 - INFO - Starting processing for year 2047
+2025-07-24 17:29:39,344 - INFO - Fetching data for year 2047 from http://www.kalacakra.org/calendar/tdata/bh_2047.txt
+2025-07-24 17:29:40,020 - INFO - Successfully fetched data for year 2047. Status code: 200
+2025-07-24 17:29:40,021 - INFO - Found holiday: Thimpu Drubchen on Sep 25 (lha mtshams) for year 2047
+2025-07-24 17:29:40,022 - INFO - Found holiday: Thimphu Tshechu on Sep 28 (chu stod) for year 2047
+2025-07-24 17:29:40,022 - INFO - Stored Thimpu Drubchen for 2047: Sep 25
+2025-07-24 17:29:40,022 - INFO - Stored Thimphu Tshechu for 2047: Sep 28 (start of 3-day holiday)
+2025-07-24 17:29:41,023 - INFO - Starting processing for year 2048
+2025-07-24 17:29:41,023 - INFO - Fetching data for year 2048 from http://www.kalacakra.org/calendar/tdata/bh_2048.txt
+2025-07-24 17:29:41,633 - INFO - Successfully fetched data for year 2048. Status code: 200
+2025-07-24 17:29:41,634 - INFO - Found holiday: Thimpu Drubchen on Sep 13 (sa ri) for year 2048
+2025-07-24 17:29:41,635 - INFO - Found holiday: Thimphu Tshechu on Sep 17 (chu stod) for year 2048
+2025-07-24 17:29:41,635 - INFO - Stored Thimpu Drubchen for 2048: Sep 13
+2025-07-24 17:29:41,636 - INFO - Stored Thimphu Tshechu for 2048: Sep 17 (start of 3-day holiday)
+2025-07-24 17:29:42,636 - INFO - Starting processing for year 2049
+2025-07-24 17:29:42,636 - INFO - Fetching data for year 2049 from http://www.kalacakra.org/calendar/tdata/bh_2049.txt
+2025-07-24 17:29:44,655 - INFO - Successfully fetched data for year 2049. Status code: 200
+2025-07-24 17:29:44,657 - INFO - Found holiday: Thimpu Drubchen on Oct 2 (lha mtshams) for year 2049
+2025-07-24 17:29:44,657 - INFO - Found holiday: Thimphu Tshechu on Oct 6 (chu smad) for year 2049
+2025-07-24 17:29:44,658 - INFO - Stored Thimpu Drubchen for 2049: Oct 2
+2025-07-24 17:29:44,658 - INFO - Stored Thimphu Tshechu for 2049: Oct 6 (start of 3-day holiday)
+2025-07-24 17:29:45,658 - INFO - Starting processing for year 2050
+2025-07-24 17:29:45,658 - INFO - Fetching data for year 2050 from http://www.kalacakra.org/calendar/tdata/bh_2050.txt
+2025-07-24 17:29:46,308 - INFO - Successfully fetched data for year 2050. Status code: 200
+2025-07-24 17:29:46,310 - INFO - Found holiday: Thimpu Drubchen on Sep 22 (sa ga) for year 2050
+2025-07-24 17:29:46,310 - INFO - Found holiday: Thimphu Tshechu on Sep 26 (chu smad) for year 2050
+2025-07-24 17:29:46,311 - INFO - Stored Thimpu Drubchen for 2050: Sep 22
+2025-07-24 17:29:46,311 - INFO - Stored Thimphu Tshechu for 2050: Sep 26 (start of 3-day holiday)
+2025-07-24 17:29:47,311 - INFO - Starting processing for year 2051
+2025-07-24 17:29:47,311 - INFO - Fetching data for year 2051 from http://www.kalacakra.org/calendar/tdata/bh_2051.txt
+2025-07-24 17:29:47,953 - INFO - Successfully fetched data for year 2051. Status code: 200
+2025-07-24 17:29:47,955 - INFO - Found holiday: Thimpu Drubchen on Sep 11 (sa ga) for year 2051
+2025-07-24 17:29:47,955 - INFO - Found holiday: Thimphu Tshechu on Sep 15 (snrubs) for year 2051
+2025-07-24 17:29:47,956 - INFO - Stored Thimpu Drubchen for 2051: Sep 11
+2025-07-24 17:29:47,956 - INFO - Stored Thimphu Tshechu for 2051: Sep 15 (start of 3-day holiday)
+2025-07-24 17:29:48,956 - INFO - Starting processing for year 2052
+2025-07-24 17:29:48,956 - INFO - Fetching data for year 2052 from http://www.kalacakra.org/calendar/tdata/bh_2052.txt
+2025-07-24 17:29:49,635 - INFO - Successfully fetched data for year 2052. Status code: 200
+2025-07-24 17:29:49,636 - INFO - Found holiday: Thimpu Drubchen on Sep 29 (lha mtshams) for year 2052
+2025-07-24 17:29:49,637 - INFO - Found holiday: Thimphu Tshechu on Oct 3 (chu smad) for year 2052
+2025-07-24 17:29:49,637 - INFO - Stored Thimpu Drubchen for 2052: Sep 29
+2025-07-24 17:29:49,637 - INFO - Stored Thimphu Tshechu for 2052: Oct 3 (start of 3-day holiday)
+2025-07-24 17:29:50,638 - INFO - Starting processing for year 2053
+2025-07-24 17:29:50,638 - INFO - Fetching data for year 2053 from http://www.kalacakra.org/calendar/tdata/bh_2053.txt
+2025-07-24 17:29:51,254 - INFO - Successfully fetched data for year 2053. Status code: 200
+2025-07-24 17:29:51,255 - INFO - Found holiday: Thimpu Drubchen on Sep 18 (sa ga) for year 2053
+2025-07-24 17:29:51,255 - INFO - Found holiday: Thimphu Tshechu on Sep 22 (chu stod) for year 2053
+2025-07-24 17:29:51,256 - INFO - Stored Thimpu Drubchen for 2053: Sep 18
+2025-07-24 17:29:51,256 - INFO - Stored Thimphu Tshechu for 2053: Sep 22 (start of 3-day holiday)
+2025-07-24 17:29:52,257 - INFO - Starting processing for year 2054
+2025-07-24 17:29:52,257 - INFO - Fetching data for year 2054 from http://www.kalacakra.org/calendar/tdata/bh_2054.txt
+2025-07-24 17:29:52,905 - INFO - Successfully fetched data for year 2054. Status code: 200
+2025-07-24 17:29:52,907 - INFO - Found holiday: Thimpu Drubchen on Oct 7 (snron) for year 2054
+2025-07-24 17:29:52,907 - INFO - Found holiday: Thimphu Tshechu on Oct 11 (gro zhin) for year 2054
+2025-07-24 17:29:52,908 - INFO - Stored Thimpu Drubchen for 2054: Oct 7
+2025-07-24 17:29:52,908 - INFO - Stored Thimphu Tshechu for 2054: Oct 11 (start of 3-day holiday)
+2025-07-24 17:29:53,908 - INFO - Starting processing for year 2055
+2025-07-24 17:29:53,908 - INFO - Fetching data for year 2055 from http://www.kalacakra.org/calendar/tdata/bh_2055.txt
+2025-07-24 17:29:54,579 - INFO - Successfully fetched data for year 2055. Status code: 200
+2025-07-24 17:29:54,580 - INFO - Found holiday: Thimpu Drubchen on Sep 26 (lha mtshams) for year 2055
+2025-07-24 17:29:54,580 - INFO - Found holiday: Thimphu Tshechu on Sep 30 (chu smad) for year 2055
+2025-07-24 17:29:54,581 - INFO - Stored Thimpu Drubchen for 2055: Sep 26
+2025-07-24 17:29:54,581 - INFO - Stored Thimphu Tshechu for 2055: Sep 30 (start of 3-day holiday)
+2025-07-24 17:29:55,582 - INFO - Starting processing for year 2056
+2025-07-24 17:29:55,582 - INFO - Fetching data for year 2056 from http://www.kalacakra.org/calendar/tdata/bh_2056.txt
+2025-07-24 17:29:56,275 - INFO - Successfully fetched data for year 2056. Status code: 200
+2025-07-24 17:29:56,276 - INFO - Found holiday: Thimpu Drubchen on Sep 15 (sa ga) for year 2056
+2025-07-24 17:29:56,276 - INFO - Found holiday: Thimphu Tshechu on Sep 18 (snrubs) for year 2056
+2025-07-24 17:29:56,277 - INFO - Stored Thimpu Drubchen for 2056: Sep 15
+2025-07-24 17:29:56,277 - INFO - Stored Thimphu Tshechu for 2056: Sep 18 (start of 3-day holiday)
+2025-07-24 17:29:57,277 - INFO - Starting processing for year 2057
+2025-07-24 17:29:57,277 - INFO - Fetching data for year 2057 from http://www.kalacakra.org/calendar/tdata/bh_2057.txt
+2025-07-24 17:29:57,938 - INFO - Successfully fetched data for year 2057. Status code: 200
+2025-07-24 17:29:57,940 - INFO - Found holiday: Thimpu Drubchen on Oct 4 (snron) for year 2057
+2025-07-24 17:29:57,940 - INFO - Found holiday: Thimphu Tshechu on Oct 7 (chu smad) for year 2057
+2025-07-24 17:29:57,941 - INFO - Stored Thimpu Drubchen for 2057: Oct 4
+2025-07-24 17:29:57,941 - INFO - Stored Thimphu Tshechu for 2057: Oct 7 (start of 3-day holiday)
+2025-07-24 17:29:58,942 - INFO - Starting processing for year 2058
+2025-07-24 17:29:58,942 - INFO - Fetching data for year 2058 from http://www.kalacakra.org/calendar/tdata/bh_2058.txt
+2025-07-24 17:29:59,617 - INFO - Successfully fetched data for year 2058. Status code: 200
+2025-07-24 17:29:59,619 - INFO - Found holiday: Thimpu Drubchen on Sep 23 (sa ga) for year 2058
+2025-07-24 17:29:59,619 - INFO - Found holiday: Thimphu Tshechu on Sep 27 (chu stod) for year 2058
+2025-07-24 17:29:59,620 - INFO - Stored Thimpu Drubchen for 2058: Sep 23
+2025-07-24 17:29:59,620 - INFO - Stored Thimphu Tshechu for 2058: Sep 27 (start of 3-day holiday)
+2025-07-24 17:30:00,620 - INFO - Starting processing for year 2059
+2025-07-24 17:30:00,620 - INFO - Fetching data for year 2059 from http://www.kalacakra.org/calendar/tdata/bh_2059.txt
+2025-07-24 17:30:01,259 - INFO - Successfully fetched data for year 2059. Status code: 200
+2025-07-24 17:30:01,261 - INFO - Found holiday: Thimpu Drubchen on Sep 13 (sa ga) for year 2059
+2025-07-24 17:30:01,261 - INFO - Found holiday: Thimphu Tshechu on Sep 17 (chu stod) for year 2059
+2025-07-24 17:30:01,262 - INFO - Stored Thimpu Drubchen for 2059: Sep 13
+2025-07-24 17:30:01,262 - INFO - Stored Thimphu Tshechu for 2059: Sep 17 (start of 3-day holiday)
+2025-07-24 17:30:02,262 - INFO - Starting processing for year 2060
+2025-07-24 17:30:02,263 - INFO - Fetching data for year 2060 from http://www.kalacakra.org/calendar/tdata/bh_2060.txt
+2025-07-24 17:30:02,874 - INFO - Successfully fetched data for year 2060. Status code: 200
+2025-07-24 17:30:02,875 - INFO - Found holiday: Thimpu Drubchen on Sep 30 (lha mtshams) for year 2060
+2025-07-24 17:30:02,875 - INFO - Found holiday: Thimphu Tshechu on Oct 5 (chu smad) for year 2060
+2025-07-24 17:30:02,876 - INFO - Stored Thimpu Drubchen for 2060: Sep 30
+2025-07-24 17:30:02,876 - INFO - Stored Thimphu Tshechu for 2060: Oct 5 (start of 3-day holiday)
+2025-07-24 17:30:03,877 - INFO - Starting processing for year 2061
+2025-07-24 17:30:03,877 - INFO - Fetching data for year 2061 from http://www.kalacakra.org/calendar/tdata/bh_2061.txt
+2025-07-24 17:30:04,486 - INFO - Successfully fetched data for year 2061. Status code: 200
+2025-07-24 17:30:04,487 - INFO - Found holiday: Thimpu Drubchen on Sep 19 (sa ga) for year 2061
+2025-07-24 17:30:04,487 - INFO - Found holiday: Thimphu Tshechu on Sep 24 (chu stod) for year 2061
+2025-07-24 17:30:04,488 - INFO - Stored Thimpu Drubchen for 2061: Sep 19
+2025-07-24 17:30:04,488 - INFO - Stored Thimphu Tshechu for 2061: Sep 24 (start of 3-day holiday)
+2025-07-24 17:30:05,489 - INFO - Starting processing for year 2062
+2025-07-24 17:30:05,489 - INFO - Fetching data for year 2062 from http://www.kalacakra.org/calendar/tdata/bh_2062.txt
+2025-07-24 17:30:06,147 - INFO - Successfully fetched data for year 2062. Status code: 200
+2025-07-24 17:30:06,148 - INFO - Found holiday: Thimpu Drubchen on Oct 8 (lha mtshams) for year 2062
+2025-07-24 17:30:06,148 - INFO - Found holiday: Thimphu Tshechu on Oct 12 (chu smad) for year 2062
+2025-07-24 17:30:06,149 - INFO - Stored Thimpu Drubchen for 2062: Oct 8
+2025-07-24 17:30:06,149 - INFO - Stored Thimphu Tshechu for 2062: Oct 12 (start of 3-day holiday)
+2025-07-24 17:30:07,150 - INFO - Starting processing for year 2063
+2025-07-24 17:30:07,150 - INFO - Fetching data for year 2063 from http://www.kalacakra.org/calendar/tdata/bh_2063.txt
+2025-07-24 17:30:07,825 - INFO - Successfully fetched data for year 2063. Status code: 200
+2025-07-24 17:30:07,826 - INFO - Found holiday: Thimpu Drubchen on Sep 27 (sa ga) for year 2063
+2025-07-24 17:30:07,827 - INFO - Found holiday: Thimphu Tshechu on Oct 2 (chu smad) for year 2063
+2025-07-24 17:30:07,827 - INFO - Stored Thimpu Drubchen for 2063: Sep 27
+2025-07-24 17:30:07,827 - INFO - Stored Thimphu Tshechu for 2063: Oct 2 (start of 3-day holiday)
+2025-07-24 17:30:08,828 - INFO - Starting processing for year 2064
+2025-07-24 17:30:08,828 - INFO - Fetching data for year 2064 from http://www.kalacakra.org/calendar/tdata/bh_2064.txt
+2025-07-24 17:30:09,509 - INFO - Successfully fetched data for year 2064. Status code: 200
+2025-07-24 17:30:09,510 - INFO - Found holiday: Thimpu Drubchen on Sep 16 (sa ga) for year 2064
+2025-07-24 17:30:09,510 - INFO - Found holiday: Thimphu Tshechu on Sep 20 (chu stod) for year 2064
+2025-07-24 17:30:09,511 - INFO - Stored Thimpu Drubchen for 2064: Sep 16
+2025-07-24 17:30:09,511 - INFO - Stored Thimphu Tshechu for 2064: Sep 20 (start of 3-day holiday)
+2025-07-24 17:30:10,511 - INFO - Starting processing for year 2065
+2025-07-24 17:30:10,511 - INFO - Fetching data for year 2065 from http://www.kalacakra.org/calendar/tdata/bh_2065.txt
+2025-07-24 17:30:11,178 - INFO - Successfully fetched data for year 2065. Status code: 200
+2025-07-24 17:30:11,179 - INFO - Found holiday: Thimpu Drubchen on Oct 5 (lha mtshams) for year 2065
+2025-07-24 17:30:11,179 - INFO - Found holiday: Thimphu Tshechu on Oct 9 (gro zhin) for year 2065
+2025-07-24 17:30:11,180 - INFO - Stored Thimpu Drubchen for 2065: Oct 5
+2025-07-24 17:30:11,180 - INFO - Stored Thimphu Tshechu for 2065: Oct 9 (start of 3-day holiday)
+2025-07-24 17:30:12,181 - INFO - Starting processing for year 2066
+2025-07-24 17:30:12,181 - INFO - Fetching data for year 2066 from http://www.kalacakra.org/calendar/tdata/bh_2066.txt
+2025-07-24 17:30:12,848 - INFO - Successfully fetched data for year 2066. Status code: 200
+2025-07-24 17:30:12,849 - INFO - Found holiday: Thimpu Drubchen on Sep 25 (lha mtshams) for year 2066
+2025-07-24 17:30:12,849 - INFO - Found holiday: Thimphu Tshechu on Sep 28 (chu stod) for year 2066
+2025-07-24 17:30:12,850 - INFO - Stored Thimpu Drubchen for 2066: Sep 25
+2025-07-24 17:30:12,850 - INFO - Stored Thimphu Tshechu for 2066: Sep 28 (start of 3-day holiday)
+2025-07-24 17:30:13,851 - INFO - Starting processing for year 2067
+2025-07-24 17:30:13,851 - INFO - Fetching data for year 2067 from http://www.kalacakra.org/calendar/tdata/bh_2067.txt
+2025-07-24 17:30:14,463 - INFO - Successfully fetched data for year 2067. Status code: 200
+2025-07-24 17:30:14,465 - INFO - Found holiday: Thimpu Drubchen on Sep 14 (sa ri) for year 2067
+2025-07-24 17:30:14,465 - INFO - Found holiday: Thimphu Tshechu on Sep 18 (chu stod) for year 2067
+2025-07-24 17:30:14,466 - INFO - Stored Thimpu Drubchen for 2067: Sep 14
+2025-07-24 17:30:14,466 - INFO - Stored Thimphu Tshechu for 2067: Sep 18 (start of 3-day holiday)
+2025-07-24 17:30:15,466 - INFO - Starting processing for year 2068
+2025-07-24 17:30:15,466 - INFO - Fetching data for year 2068 from http://www.kalacakra.org/calendar/tdata/bh_2068.txt
+2025-07-24 17:30:16,131 - INFO - Successfully fetched data for year 2068. Status code: 200
+2025-07-24 17:30:16,133 - INFO - Found holiday: Thimpu Drubchen on Oct 2 (lha mtshams) for year 2068
+2025-07-24 17:30:16,133 - INFO - Found holiday: Thimphu Tshechu on Oct 6 (chu smad) for year 2068
+2025-07-24 17:30:16,134 - INFO - Stored Thimpu Drubchen for 2068: Oct 2
+2025-07-24 17:30:16,134 - INFO - Stored Thimphu Tshechu for 2068: Oct 6 (start of 3-day holiday)
+2025-07-24 17:30:17,134 - INFO - Starting processing for year 2069
+2025-07-24 17:30:17,134 - INFO - Fetching data for year 2069 from http://www.kalacakra.org/calendar/tdata/bh_2069.txt
+2025-07-24 17:30:17,769 - INFO - Successfully fetched data for year 2069. Status code: 200
+2025-07-24 17:30:17,771 - INFO - Found holiday: Thimpu Drubchen on Sep 21 (sa ga) for year 2069
+2025-07-24 17:30:17,771 - INFO - Found holiday: Thimphu Tshechu on Sep 25 (chu stod) for year 2069
+2025-07-24 17:30:17,772 - INFO - Stored Thimpu Drubchen for 2069: Sep 21
+2025-07-24 17:30:17,772 - INFO - Stored Thimphu Tshechu for 2069: Sep 25 (start of 3-day holiday)
+2025-07-24 17:30:18,772 - INFO - Starting processing for year 2070
+2025-07-24 17:30:18,772 - INFO - Fetching data for year 2070 from http://www.kalacakra.org/calendar/tdata/bh_2070.txt
+2025-07-24 17:30:19,390 - INFO - Successfully fetched data for year 2070. Status code: 200
+2025-07-24 17:30:19,391 - INFO - Found holiday: Thimpu Drubchen on Sep 10 (sa ri) for year 2070
+2025-07-24 17:30:19,392 - INFO - Found holiday: Thimphu Tshechu on Sep 15 (chu stod) for year 2070
+2025-07-24 17:30:19,392 - INFO - Stored Thimpu Drubchen for 2070: Sep 10
+2025-07-24 17:30:19,393 - INFO - Stored Thimphu Tshechu for 2070: Sep 15 (start of 3-day holiday)
+2025-07-24 17:30:20,393 - INFO - Starting processing for year 2071
+2025-07-24 17:30:20,393 - INFO - Fetching data for year 2071 from http://www.kalacakra.org/calendar/tdata/bh_2071.txt
+2025-07-24 17:30:21,061 - INFO - Successfully fetched data for year 2071. Status code: 200
+2025-07-24 17:30:21,062 - INFO - Found holiday: Thimpu Drubchen on Sep 29 (lha mtshams) for year 2071
+2025-07-24 17:30:21,062 - INFO - Found holiday: Thimphu Tshechu on Oct 3 (chu stod) for year 2071
+2025-07-24 17:30:21,063 - INFO - Stored Thimpu Drubchen for 2071: Sep 29
+2025-07-24 17:30:21,063 - INFO - Stored Thimphu Tshechu for 2071: Oct 3 (start of 3-day holiday)
+2025-07-24 17:30:22,064 - INFO - Starting processing for year 2072
+2025-07-24 17:30:22,064 - INFO - Fetching data for year 2072 from http://www.kalacakra.org/calendar/tdata/bh_2072.txt
+2025-07-24 17:30:22,710 - INFO - Successfully fetched data for year 2072. Status code: 200
+2025-07-24 17:30:22,711 - INFO - Found holiday: Thimpu Drubchen on Sep 17 (sa ga) for year 2072
+2025-07-24 17:30:22,712 - INFO - Found holiday: Thimphu Tshechu on Sep 21 (chu stod) for year 2072
+2025-07-24 17:30:22,712 - INFO - Stored Thimpu Drubchen for 2072: Sep 17
+2025-07-24 17:30:22,712 - INFO - Stored Thimphu Tshechu for 2072: Sep 21 (start of 3-day holiday)
+2025-07-24 17:30:23,713 - INFO - Starting processing for year 2073
+2025-07-24 17:30:23,713 - INFO - Fetching data for year 2073 from http://www.kalacakra.org/calendar/tdata/bh_2073.txt
+2025-07-24 17:30:24,385 - INFO - Successfully fetched data for year 2073. Status code: 200
+2025-07-24 17:30:24,387 - INFO - Found holiday: Thimpu Drubchen on Oct 6 (lha mtshams) for year 2073
+2025-07-24 17:30:24,387 - INFO - Found holiday: Thimphu Tshechu on Oct 10 (chu smad) for year 2073
+2025-07-24 17:30:24,388 - INFO - Stored Thimpu Drubchen for 2073: Oct 6
+2025-07-24 17:30:24,388 - INFO - Stored Thimphu Tshechu for 2073: Oct 10 (start of 3-day holiday)
+2025-07-24 17:30:25,388 - INFO - Starting processing for year 2074
+2025-07-24 17:30:25,388 - INFO - Fetching data for year 2074 from http://www.kalacakra.org/calendar/tdata/bh_2074.txt
+2025-07-24 17:30:26,050 - INFO - Successfully fetched data for year 2074. Status code: 200
+2025-07-24 17:30:26,052 - INFO - Found holiday: Thimpu Drubchen on Sep 26 (lha mtshams) for year 2074
+2025-07-24 17:30:26,052 - INFO - Found holiday: Thimphu Tshechu on Sep 30 (chu smad) for year 2074
+2025-07-24 17:30:26,053 - INFO - Stored Thimpu Drubchen for 2074: Sep 26
+2025-07-24 17:30:26,053 - INFO - Stored Thimphu Tshechu for 2074: Sep 30 (start of 3-day holiday)
+2025-07-24 17:30:27,053 - INFO - Starting processing for year 2075
+2025-07-24 17:30:27,053 - INFO - Fetching data for year 2075 from http://www.kalacakra.org/calendar/tdata/bh_2075.txt
+2025-07-24 17:30:27,702 - INFO - Successfully fetched data for year 2075. Status code: 200
+2025-07-24 17:30:27,704 - INFO - Found holiday: Thimpu Drubchen on Sep 16 (sa ga) for year 2075
+2025-07-24 17:30:27,704 - INFO - Found holiday: Thimphu Tshechu on Sep 19 (snrubs) for year 2075
+2025-07-24 17:30:27,705 - INFO - Stored Thimpu Drubchen for 2075: Sep 16
+2025-07-24 17:30:27,705 - INFO - Stored Thimphu Tshechu for 2075: Sep 19 (start of 3-day holiday)
+2025-07-24 17:30:28,705 - INFO - Starting processing for year 2076
+2025-07-24 17:30:28,705 - INFO - Fetching data for year 2076 from http://www.kalacakra.org/calendar/tdata/bh_2076.txt
+2025-07-24 17:30:29,382 - INFO - Successfully fetched data for year 2076. Status code: 200
+2025-07-24 17:30:29,383 - INFO - Found holiday: Thimpu Drubchen on Oct 4 (snron) for year 2076
+2025-07-24 17:30:29,383 - INFO - Found holiday: Thimphu Tshechu on Oct 7 (chu smad) for year 2076
+2025-07-24 17:30:29,384 - INFO - Stored Thimpu Drubchen for 2076: Oct 4
+2025-07-24 17:30:29,384 - INFO - Stored Thimphu Tshechu for 2076: Oct 7 (start of 3-day holiday)
+2025-07-24 17:30:30,384 - INFO - Starting processing for year 2077
+2025-07-24 17:30:30,385 - INFO - Fetching data for year 2077 from http://www.kalacakra.org/calendar/tdata/bh_2077.txt
+2025-07-24 17:30:31,042 - INFO - Successfully fetched data for year 2077. Status code: 200
+2025-07-24 17:30:31,044 - INFO - Found holiday: Thimpu Drubchen on Sep 23 (sa ga) for year 2077
+2025-07-24 17:30:31,044 - INFO - Found holiday: Thimphu Tshechu on Sep 27 (chu stod) for year 2077
+2025-07-24 17:30:31,045 - INFO - Stored Thimpu Drubchen for 2077: Sep 23
+2025-07-24 17:30:31,045 - INFO - Stored Thimphu Tshechu for 2077: Sep 27 (start of 3-day holiday)
+2025-07-24 17:30:32,045 - INFO - Starting processing for year 2078
+2025-07-24 17:30:32,045 - INFO - Fetching data for year 2078 from http://www.kalacakra.org/calendar/tdata/bh_2078.txt
+2025-07-24 17:30:32,715 - INFO - Successfully fetched data for year 2078. Status code: 200
+2025-07-24 17:30:32,716 - INFO - Found holiday: Thimpu Drubchen on Sep 12 (sa ri) for year 2078
+2025-07-24 17:30:32,716 - INFO - Found holiday: Thimphu Tshechu on Sep 16 (snrubs) for year 2078
+2025-07-24 17:30:32,717 - INFO - Stored Thimpu Drubchen for 2078: Sep 12
+2025-07-24 17:30:32,717 - INFO - Stored Thimphu Tshechu for 2078: Sep 16 (start of 3-day holiday)
+2025-07-24 17:30:33,718 - INFO - Starting processing for year 2079
+2025-07-24 17:30:33,718 - INFO - Fetching data for year 2079 from http://www.kalacakra.org/calendar/tdata/bh_2079.txt
+2025-07-24 17:30:34,414 - INFO - Successfully fetched data for year 2079. Status code: 200
+2025-07-24 17:30:34,415 - INFO - Found holiday: Thimpu Drubchen on Oct 1 (lha mtshams) for year 2079
+2025-07-24 17:30:34,415 - INFO - Found holiday: Thimphu Tshechu on Oct 5 (chu smad) for year 2079
+2025-07-24 17:30:34,416 - INFO - Stored Thimpu Drubchen for 2079: Oct 1
+2025-07-24 17:30:34,416 - INFO - Stored Thimphu Tshechu for 2079: Oct 5 (start of 3-day holiday)
+2025-07-24 17:30:35,417 - INFO - Starting processing for year 2080
+2025-07-24 17:30:35,417 - INFO - Fetching data for year 2080 from http://www.kalacakra.org/calendar/tdata/bh_2080.txt
+2025-07-24 17:30:36,032 - INFO - Successfully fetched data for year 2080. Status code: 200
+2025-07-24 17:30:36,033 - INFO - Found holiday: Thimpu Drubchen on Sep 19 (sa ga) for year 2080
+2025-07-24 17:30:36,033 - INFO - Found holiday: Thimphu Tshechu on Sep 23 (chu stod) for year 2080
+2025-07-24 17:30:36,034 - INFO - Stored Thimpu Drubchen for 2080: Sep 19
+2025-07-24 17:30:36,034 - INFO - Stored Thimphu Tshechu for 2080: Sep 23 (start of 3-day holiday)
+2025-07-24 17:30:37,034 - INFO - Starting processing for year 2081
+2025-07-24 17:30:37,034 - INFO - Fetching data for year 2081 from http://www.kalacakra.org/calendar/tdata/bh_2081.txt
+2025-07-24 17:30:37,689 - INFO - Successfully fetched data for year 2081. Status code: 200
+2025-07-24 17:30:37,691 - INFO - Found holiday: Thimpu Drubchen on Oct 8 (snron) for year 2081
+2025-07-24 17:30:37,691 - INFO - Found holiday: Thimphu Tshechu on Oct 12 (gro zhin) for year 2081
+2025-07-24 17:30:37,692 - INFO - Stored Thimpu Drubchen for 2081: Oct 8
+2025-07-24 17:30:37,692 - INFO - Stored Thimphu Tshechu for 2081: Oct 12 (start of 3-day holiday)
+2025-07-24 17:30:38,692 - INFO - Starting processing for year 2082
+2025-07-24 17:30:38,692 - INFO - Fetching data for year 2082 from http://www.kalacakra.org/calendar/tdata/bh_2082.txt
+2025-07-24 17:30:39,308 - INFO - Successfully fetched data for year 2082. Status code: 200
+2025-07-24 17:30:39,309 - INFO - Found holiday: Thimpu Drubchen on Sep 27 (sa ga) for year 2082
+2025-07-24 17:30:39,310 - INFO - Found holiday: Thimphu Tshechu on Oct 1 (chu smad) for year 2082
+2025-07-24 17:30:39,311 - INFO - Stored Thimpu Drubchen for 2082: Sep 27
+2025-07-24 17:30:39,311 - INFO - Stored Thimphu Tshechu for 2082: Oct 1 (start of 3-day holiday)
+2025-07-24 17:30:40,311 - INFO - Starting processing for year 2083
+2025-07-24 17:30:40,311 - INFO - Fetching data for year 2083 from http://www.kalacakra.org/calendar/tdata/bh_2083.txt
+2025-07-24 17:30:41,000 - INFO - Successfully fetched data for year 2083. Status code: 200
+2025-07-24 17:30:41,001 - INFO - Found holiday: Thimpu Drubchen on Sep 17 (sa ga) for year 2083
+2025-07-24 17:30:41,001 - INFO - Found holiday: Thimphu Tshechu on Sep 21 (chu stod) for year 2083
+2025-07-24 17:30:41,002 - INFO - Stored Thimpu Drubchen for 2083: Sep 17
+2025-07-24 17:30:41,002 - INFO - Stored Thimphu Tshechu for 2083: Sep 21 (start of 3-day holiday)
+2025-07-24 17:30:42,003 - INFO - Starting processing for year 2084
+2025-07-24 17:30:42,003 - INFO - Fetching data for year 2084 from http://www.kalacakra.org/calendar/tdata/bh_2084.txt
+2025-07-24 17:30:42,658 - INFO - Successfully fetched data for year 2084. Status code: 200
+2025-07-24 17:30:42,660 - INFO - Found holiday: Thimpu Drubchen on Oct 5 (lha mtshams) for year 2084
+2025-07-24 17:30:42,660 - INFO - Found holiday: Thimphu Tshechu on Oct 9 (gro zhin) for year 2084
+2025-07-24 17:30:42,660 - INFO - Stored Thimpu Drubchen for 2084: Oct 5
+2025-07-24 17:30:42,661 - INFO - Stored Thimphu Tshechu for 2084: Oct 9 (start of 3-day holiday)
+2025-07-24 17:30:43,661 - INFO - Starting processing for year 2085
+2025-07-24 17:30:43,661 - INFO - Fetching data for year 2085 from http://www.kalacakra.org/calendar/tdata/bh_2085.txt
+2025-07-24 17:30:44,265 - INFO - Successfully fetched data for year 2085. Status code: 200
+2025-07-24 17:30:44,266 - INFO - Found holiday: Thimpu Drubchen on Sep 25 (lha mtshams) for year 2085
+2025-07-24 17:30:44,266 - INFO - Found holiday: Thimphu Tshechu on Sep 28 (chu stod) for year 2085
+2025-07-24 17:30:44,267 - INFO - Stored Thimpu Drubchen for 2085: Sep 25
+2025-07-24 17:30:44,267 - INFO - Stored Thimphu Tshechu for 2085: Sep 28 (start of 3-day holiday)
+2025-07-24 17:30:45,268 - INFO - Starting processing for year 2086
+2025-07-24 17:30:45,268 - INFO - Fetching data for year 2086 from http://www.kalacakra.org/calendar/tdata/bh_2086.txt
+2025-07-24 17:30:45,937 - INFO - Successfully fetched data for year 2086. Status code: 200
+2025-07-24 17:30:45,938 - INFO - Found holiday: Thimpu Drubchen on Sep 14 (sa ga) for year 2086
+2025-07-24 17:30:45,938 - INFO - Found holiday: Thimphu Tshechu on Sep 18 (chu stod) for year 2086
+2025-07-24 17:30:45,939 - INFO - Stored Thimpu Drubchen for 2086: Sep 14
+2025-07-24 17:30:45,939 - INFO - Stored Thimphu Tshechu for 2086: Sep 18 (start of 3-day holiday)
+2025-07-24 17:30:46,940 - INFO - Starting processing for year 2087
+2025-07-24 17:30:46,940 - INFO - Fetching data for year 2087 from http://www.kalacakra.org/calendar/tdata/bh_2087.txt
+2025-07-24 17:30:47,580 - INFO - Successfully fetched data for year 2087. Status code: 200
+2025-07-24 17:30:47,581 - INFO - Found holiday: Thimpu Drubchen on Oct 3 (lha mtshams) for year 2087
+2025-07-24 17:30:47,581 - INFO - Found holiday: Thimphu Tshechu on Oct 7 (chu smad) for year 2087
+2025-07-24 17:30:47,582 - INFO - Stored Thimpu Drubchen for 2087: Oct 3
+2025-07-24 17:30:47,582 - INFO - Stored Thimphu Tshechu for 2087: Oct 7 (start of 3-day holiday)
+2025-07-24 17:30:48,582 - INFO - Starting processing for year 2088
+2025-07-24 17:30:48,583 - INFO - Fetching data for year 2088 from http://www.kalacakra.org/calendar/tdata/bh_2088.txt
+2025-07-24 17:30:49,195 - INFO - Successfully fetched data for year 2088. Status code: 200
+2025-07-24 17:30:49,196 - INFO - Found holiday: Thimpu Drubchen on Sep 21 (lha mtshams) for year 2088
+2025-07-24 17:30:49,197 - INFO - Found holiday: Thimphu Tshechu on Sep 25 (chu stod) for year 2088
+2025-07-24 17:30:49,198 - INFO - Stored Thimpu Drubchen for 2088: Sep 21
+2025-07-24 17:30:49,198 - INFO - Stored Thimphu Tshechu for 2088: Sep 25 (start of 3-day holiday)
+2025-07-24 17:30:50,198 - INFO - Starting processing for year 2089
+2025-07-24 17:30:50,198 - INFO - Fetching data for year 2089 from http://www.kalacakra.org/calendar/tdata/bh_2089.txt
+2025-07-24 17:30:50,870 - INFO - Successfully fetched data for year 2089. Status code: 200
+2025-07-24 17:30:50,872 - INFO - Found holiday: Thimpu Drubchen on Sep 10 (sa ga) for year 2089
+2025-07-24 17:30:50,872 - INFO - Found holiday: Thimphu Tshechu on Sep 14 (snrubs) for year 2089
+2025-07-24 17:30:50,872 - INFO - Found holiday: Thimpu Drubchen on Oct 9 (lha mtshams) for year 2089
+2025-07-24 17:30:50,872 - INFO - Found holiday: Thimphu Tshechu on Oct 14 (gro zhin) for year 2089
+2025-07-24 17:30:50,873 - INFO - Stored Thimpu Drubchen for 2089: Oct 9
+2025-07-24 17:30:50,873 - INFO - Stored Thimphu Tshechu for 2089: Oct 14 (start of 3-day holiday)
+2025-07-24 17:30:51,874 - INFO - Starting processing for year 2090
+2025-07-24 17:30:51,874 - INFO - Fetching data for year 2090 from http://www.kalacakra.org/calendar/tdata/bh_2090.txt
+2025-07-24 17:30:52,480 - INFO - Successfully fetched data for year 2090. Status code: 200
+2025-07-24 17:30:52,482 - INFO - Found holiday: Thimpu Drubchen on Sep 29 (lha mtshams) for year 2090
+2025-07-24 17:30:52,482 - INFO - Found holiday: Thimphu Tshechu on Oct 3 (chu smad) for year 2090
+2025-07-24 17:30:52,483 - INFO - Stored Thimpu Drubchen for 2090: Sep 29
+2025-07-24 17:30:52,483 - INFO - Stored Thimphu Tshechu for 2090: Oct 3 (start of 3-day holiday)
+2025-07-24 17:30:53,483 - INFO - Starting processing for year 2091
+2025-07-24 17:30:53,483 - INFO - Fetching data for year 2091 from http://www.kalacakra.org/calendar/tdata/bh_2091.txt
+2025-07-24 17:30:54,121 - INFO - Successfully fetched data for year 2091. Status code: 200
+2025-07-24 17:30:55,123 - INFO - Starting processing for year 2092
+2025-07-24 17:30:55,123 - INFO - Fetching data for year 2092 from http://www.kalacakra.org/calendar/tdata/bh_2092.txt
+2025-07-24 17:30:55,736 - INFO - Successfully fetched data for year 2092. Status code: 200
+2025-07-24 17:30:56,738 - INFO - Starting processing for year 2093
+2025-07-24 17:30:56,738 - INFO - Fetching data for year 2093 from http://www.kalacakra.org/calendar/tdata/bh_2093.txt
+2025-07-24 17:30:57,357 - INFO - Successfully fetched data for year 2093. Status code: 200
+2025-07-24 17:30:58,360 - INFO - Starting processing for year 2094
+2025-07-24 17:30:58,360 - INFO - Fetching data for year 2094 from http://www.kalacakra.org/calendar/tdata/bh_2094.txt
+2025-07-24 17:30:59,025 - INFO - Successfully fetched data for year 2094. Status code: 200
+2025-07-24 17:31:00,027 - INFO - Starting processing for year 2095
+2025-07-24 17:31:00,027 - INFO - Fetching data for year 2095 from http://www.kalacakra.org/calendar/tdata/bh_2095.txt
+2025-07-24 17:31:00,696 - INFO - Successfully fetched data for year 2095. Status code: 200
+2025-07-24 17:31:01,698 - INFO - Starting processing for year 2096
+2025-07-24 17:31:01,698 - INFO - Fetching data for year 2096 from http://www.kalacakra.org/calendar/tdata/bh_2096.txt
+2025-07-24 17:31:02,367 - INFO - Successfully fetched data for year 2096. Status code: 200
+2025-07-24 17:31:03,370 - INFO - Starting processing for year 2097
+2025-07-24 17:31:03,370 - INFO - Fetching data for year 2097 from http://www.kalacakra.org/calendar/tdata/bh_2097.txt
+2025-07-24 17:31:04,031 - INFO - Successfully fetched data for year 2097. Status code: 200
+2025-07-24 17:31:05,033 - INFO - Starting processing for year 2098
+2025-07-24 17:31:05,033 - INFO - Fetching data for year 2098 from http://www.kalacakra.org/calendar/tdata/bh_2098.txt
+2025-07-24 17:31:05,676 - INFO - Successfully fetched data for year 2098. Status code: 200
+2025-07-24 17:31:06,679 - INFO - Starting processing for year 2099
+2025-07-24 17:31:06,679 - INFO - Fetching data for year 2099 from http://www.kalacakra.org/calendar/tdata/bh_2099.txt
+2025-07-24 17:31:07,351 - INFO - Successfully fetched data for year 2099. Status code: 200
